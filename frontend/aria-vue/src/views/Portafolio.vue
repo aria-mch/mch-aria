@@ -1,4 +1,4 @@
-
+```vue
 <template>
   <section id="portafolio" class="portafolio">
 
@@ -6,15 +6,15 @@
       <div>
         <span class="etiqueta">NUESTRO TRABAJO</span>
         <h2>
-          Ideas en proceso,
-          <span>soluciones en construcción.</span>
+          Soluciones digitales
+          <span>para necesidades reales.</span>
         </h2>
       </div>
 
       <p>
-        Cada proyecto representa una oportunidad para
-        aplicar la tecnología de forma práctica,
-        creativa y funcional.
+        Conoce algunas de las soluciones y servicios
+        que forman parte de nuestra propuesta tecnológica,
+        desarrollados con atención a cada necesidad.
       </p>
     </div>
 
@@ -23,15 +23,31 @@
       <!-- PROYECTO 1 -->
       <article class="proyecto proyecto-principal">
         <div class="proyecto-visual visual-web">
-          <span class="visual-etiqueta">01 / DESARROLLO WEB</span>
+          <span class="visual-etiqueta">01 / PROYECTO WEB</span>
 
           <div class="web-concepto">
-            <div class="web-barra"></div>
-            <div class="web-bloque"></div>
-            <div class="web-lineas">
-              <span></span>
-              <span></span>
-              <span></span>
+            <div class="web-ventana">
+              <div class="web-controles">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+
+              <div class="web-menu">
+                <div class="web-logo">MCH ARIA</div>
+                <div class="web-enlaces">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+
+              <div class="web-portada">
+                <div class="web-titulo"></div>
+                <div class="web-subtitulo"></div>
+                <div class="web-boton"></div>
+                <div class="web-figura"></div>
+              </div>
             </div>
           </div>
         </div>
@@ -41,9 +57,9 @@
             <span class="proyecto-categoria">PROYECTO PROPIO</span>
             <h3>Sitio web MCH Aria</h3>
             <p>
-              Desarrollo de una plataforma digital para
-              presentar servicios, compartir recursos
-              y establecer contacto con clientes.
+              Desarrollo de nuestra propia plataforma digital
+              para presentar servicios, compartir recursos
+              y facilitar el contacto con clientes.
             </p>
           </div>
           <span class="proyecto-numero">01</span>
@@ -53,23 +69,46 @@
       <!-- PROYECTO 2 -->
       <article class="proyecto proyecto-secundario">
         <div class="proyecto-visual visual-digital">
-          <span class="visual-etiqueta">02 / SOLUCIONES DIGITALES</span>
+          <span class="visual-etiqueta">02 / DESARROLLO WEB</span>
 
           <div class="digital-concepto">
-            <div class="digital-circulo"></div>
-            <div class="digital-linea"></div>
-            <div class="digital-cuadro"></div>
+            <div class="digital-ventana">
+              <div class="digital-cabecera">
+                <span></span>
+                <span></span>
+              </div>
+
+              <div class="digital-portada">
+                <div class="digital-textos">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <div class="digital-boton"></div>
+                </div>
+
+                <div class="digital-imagen">
+                  <div class="digital-circulo"></div>
+                  <div class="digital-cuadro"></div>
+                </div>
+              </div>
+
+              <div class="digital-secciones">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
           </div>
         </div>
 
         <div class="proyecto-informacion">
           <div>
-            <span class="proyecto-categoria">EN DESARROLLO</span>
-            <h3>Recursos y herramientas digitales</h3>
+            <span class="proyecto-categoria">SERVICIO</span>
+            <h3>Sitios web informativos</h3>
             <p>
-              Exploración de recursos tecnológicos
-              para facilitar actividades y procesos
-              cotidianos.
+              Desarrollo de sitios web para presentar
+              información, servicios y medios de contacto
+              de personas y pequeños negocios.
             </p>
           </div>
           <span class="proyecto-numero">02</span>
@@ -82,30 +121,46 @@
           <span class="visual-etiqueta">03 / ASESORÍA DIGITAL</span>
 
           <div class="asesoria-concepto">
-            <div class="asesoria-hoja">
-              <span></span>
-              <span></span>
-              <span></span>
-              <span></span>
+            <div class="asesoria-documento">
+              <div class="asesoria-documento-cabecera">
+                DOC
+              </div>
+
+              <div class="asesoria-lineas">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
             </div>
 
-            <div class="asesoria-grafica">
-              <i></i>
-              <i></i>
-              <i></i>
-              <i></i>
+            <div class="asesoria-hoja-calculo">
+              <div class="asesoria-excel-cabecera">X</div>
+
+              <div class="asesoria-celdas">
+                <span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+              </div>
+
+              <div class="asesoria-grafica">
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+              </div>
             </div>
           </div>
         </div>
 
         <div class="proyecto-informacion">
           <div>
-            <span class="proyecto-categoria">CONCEPTO DE SERVICIO</span>
+            <span class="proyecto-categoria">SERVICIO</span>
             <h3>Asesorías en herramientas digitales</h3>
             <p>
-              Propuesta de acompañamiento para aprovechar
-              herramientas como Word y Excel en actividades
-              académicas y profesionales.
+              Orientación práctica en herramientas como
+              Word y Excel para resolver dudas y facilitar
+              actividades académicas y profesionales.
             </p>
           </div>
           <span class="proyecto-numero">03</span>
@@ -115,23 +170,37 @@
       <!-- PROYECTO 4 -->
       <article class="proyecto proyecto-secundario">
         <div class="proyecto-visual visual-herramientas">
-          <span class="visual-etiqueta">04 / ORGANIZACIÓN DIGITAL</span>
+          <span class="visual-etiqueta">04 / SOFTWARE</span>
 
           <div class="herramientas-concepto">
-            <div class="herramienta herramienta-uno">A</div>
-            <div class="herramienta herramienta-dos">B</div>
-            <div class="herramienta herramienta-tres">C</div>
+            <div class="software-laptop">
+              <div class="software-pantalla">
+                <span class="software-engranaje">⚙</span>
+
+                <div class="software-progreso">
+                  <span></span>
+                </div>
+
+                <span class="software-texto">Instalando...</span>
+              </div>
+
+              <div class="software-base"></div>
+            </div>
+
+            <div class="software-icono software-windows">W</div>
+            <div class="software-icono software-office">O</div>
+            <div class="software-icono software-seguridad">✓</div>
           </div>
         </div>
 
         <div class="proyecto-informacion">
           <div>
-            <span class="proyecto-categoria">CONCEPTO DE SOLUCIÓN</span>
-            <h3>Herramientas para pequeños negocios</h3>
+            <span class="proyecto-categoria">SERVICIO</span>
+            <h3>Instalación y configuración de programas</h3>
             <p>
-              Exploración de soluciones digitales sencillas
-              para organizar información y facilitar
-              actividades de trabajo.
+              Instalación y configuración de programas
+              de acuerdo con las necesidades de cada
+              usuario y las características de su equipo.
             </p>
           </div>
           <span class="proyecto-numero">04</span>
@@ -139,11 +208,12 @@
       </article>
 
     </div>
-
   </section>
 </template>
 
 <style scoped>
+/* SECCIÓN GENERAL */
+
 .portafolio {
   padding: 110px 8%;
 }
@@ -184,6 +254,8 @@
   line-height: 1.8;
 }
 
+/* DISTRIBUCIÓN DE PROYECTOS */
+
 .portafolio-contenido {
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
@@ -193,11 +265,24 @@
 
 .proyecto {
   min-width: 0;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .proyecto-secundario {
   margin-top: 90px;
 }
+
+/* EFECTO HOVER */
+
+@media (hover: hover) and (pointer: fine) {
+  .proyecto:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(23, 37, 84, 0.12);
+  }
+}
+
+/* CONTENEDORES VISUALES */
 
 .proyecto-visual {
   position: relative;
@@ -223,83 +308,465 @@
   letter-spacing: 1.5px;
 }
 
+/* FICHA 1 - SITIO WEB MCH ARIA */
+
 .web-concepto {
-  width: 65%;
-  height: 170px;
-  padding: 15px;
+  width: 78%;
+  max-width: 440px;
+  padding: 9px;
   background: white;
   border: 1px solid var(--color-borde);
-  box-shadow: 0 15px 40px rgba(23, 37, 84, 0.08);
+  border-radius: 8px;
+  box-shadow: 0 20px 45px rgba(23, 37, 84, 0.14);
+  transform: perspective(800px) rotateY(-5deg);
 }
 
-.web-barra {
-  height: 10px;
-  width: 35%;
-  margin-bottom: 20px;
-  background: var(--color-tecnologico);
+.web-ventana {
+  overflow: hidden;
+  background: #F8FAFC;
+  border-radius: 4px;
 }
 
-.web-bloque {
-  height: 65px;
-  background: linear-gradient(110deg, #3157A4, #4B83E8);
+.web-controles {
+  height: 22px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 10px;
+  background: #E8EEF7;
 }
 
-.web-lineas {
+.web-controles span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #94A3B8;
+}
+
+.web-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: white;
+}
+
+.web-logo {
+  color: var(--color-marino);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.web-enlaces {
   display: flex;
   gap: 8px;
-  margin-top: 12px;
 }
 
-.web-lineas span {
-  height: 5px;
-  flex: 1;
-  background: #DCE5F5;
+.web-enlaces span {
+  width: 22px;
+  height: 4px;
+  background: #CBD5E1;
+  border-radius: 5px;
 }
+
+.web-portada {
+  position: relative;
+  min-height: 115px;
+  padding: 18px;
+  overflow: hidden;
+  background: linear-gradient(120deg, #EAF1FC, #DCE8FA);
+}
+
+.web-titulo {
+  width: 48%;
+  height: 10px;
+  margin-bottom: 9px;
+  background: var(--color-marino);
+  border-radius: 3px;
+}
+
+.web-subtitulo {
+  width: 38%;
+  height: 5px;
+  background: #94A3B8;
+  border-radius: 3px;
+}
+
+.web-boton {
+  width: 55px;
+  height: 15px;
+  margin-top: 13px;
+  background: var(--color-tecnologico);
+  border-radius: 3px;
+}
+
+.web-figura {
+  position: absolute;
+  width: 85px;
+  height: 85px;
+  right: 20px;
+  top: 17px;
+  border: 12px solid rgba(75, 131, 232, 0.25);
+  border-radius: 50%;
+}
+
+/* FICHA 2 - SITIOS WEB INFORMATIVOS */
 
 .digital-concepto {
+  width: 68%;
+  max-width: 340px;
+  padding: 9px;
+  background: white;
+  border: 1px solid var(--color-borde);
+  border-radius: 8px;
+  box-shadow: 0 18px 40px rgba(23, 37, 84, 0.12);
+  transform: perspective(700px) rotateY(5deg) scale(0.88);
+}
+
+.digital-ventana {
+  overflow: hidden;
+  background: #F8FAFC;
+}
+
+.digital-cabecera {
+  height: 23px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 10px;
+  background: #E8EEF7;
+}
+
+.digital-cabecera span:first-child {
+  width: 48px;
+  height: 6px;
+  background: var(--color-tecnologico);
+  border-radius: 4px;
+}
+
+.digital-cabecera span:last-child {
+  width: 55px;
+  height: 5px;
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+
+.digital-portada {
+  min-height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  background: #FFFFFF;
+}
+
+.digital-textos {
+  width: 52%;
+}
+
+.digital-textos span {
+  display: block;
+  height: 6px;
+  margin-bottom: 8px;
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+
+.digital-textos span:first-child {
+  width: 90%;
+  height: 10px;
+  background: var(--color-marino);
+}
+
+.digital-textos span:nth-child(2) {
+  width: 75%;
+}
+
+.digital-textos span:nth-child(3) {
+  width: 60%;
+}
+
+.digital-boton {
+  width: 48px;
+  height: 14px;
+  margin-top: 10px;
+  background: var(--color-azul);
+  border-radius: 3px;
+}
+
+.digital-imagen {
   position: relative;
-  width: 180px;
-  height: 150px;
+  width: 95px;
+  height: 75px;
+  overflow: hidden;
+  background: #E6EEFC;
+  border-radius: 5px;
 }
 
 .digital-circulo {
   position: absolute;
-  width: 110px;
-  height: 110px;
-  top: 15px;
-  left: 25px;
-  border: 2px solid var(--color-azul);
+  width: 48px;
+  height: 48px;
+  top: 12px;
+  left: 12px;
+  background: #4B83E8;
   border-radius: 50%;
-}
-
-.digital-linea {
-  position: absolute;
-  width: 150px;
-  height: 1px;
-  top: 75px;
-  left: 10px;
-  background: var(--color-tecnologico);
-  transform: rotate(-35deg);
 }
 
 .digital-cuadro {
   position: absolute;
-  width: 45px;
-  height: 45px;
-  right: 0;
-  bottom: 5px;
-  border: 2px solid var(--color-tecnologico);
-  background: var(--color-superficie-hover);
+  width: 35px;
+  height: 48px;
+  right: 8px;
+  bottom: 0;
+  background: #3157A4;
+  border-radius: 15px 15px 0 0;
 }
+
+.digital-secciones {
+  display: flex;
+  gap: 9px;
+  padding: 12px;
+  background: #F1F5F9;
+}
+
+.digital-secciones span {
+  height: 18px;
+  flex: 1;
+  background: #DCE5F5;
+  border-radius: 3px;
+}
+
+/* FICHA 3 - ASESORÍAS DIGITALES */
+
+.asesoria-concepto {
+  position: relative;
+  width: 260px;
+  height: 175px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.asesoria-documento {
+  position: absolute;
+  left: 5px;
+  top: 15px;
+  width: 105px;
+  height: 135px;
+  padding: 12px;
+  background: white;
+  border: 1px solid var(--color-borde);
+  border-radius: 5px;
+  box-shadow: 0 15px 30px rgba(23, 37, 84, 0.12);
+  transform: rotate(-7deg);
+}
+
+.asesoria-documento-cabecera {
+  width: 27px;
+  height: 27px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 12px;
+  background: #3157A4;
+  color: white;
+  font-size: 10px;
+  font-weight: 800;
+  border-radius: 3px;
+}
+
+.asesoria-lineas span {
+  display: block;
+  height: 5px;
+  margin-bottom: 9px;
+  background: #DCE5F5;
+  border-radius: 3px;
+}
+
+.asesoria-lineas span:nth-child(2) {
+  width: 75%;
+}
+
+.asesoria-lineas span:nth-child(4) {
+  width: 60%;
+}
+
+.asesoria-hoja-calculo {
+  position: absolute;
+  right: 0;
+  top: 28px;
+  width: 135px;
+  height: 125px;
+  padding: 10px;
+  background: white;
+  border: 1px solid var(--color-borde);
+  border-radius: 5px;
+  box-shadow: 0 15px 30px rgba(23, 37, 84, 0.15);
+  transform: rotate(6deg);
+}
+
+.asesoria-excel-cabecera {
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 7px;
+  background: #21865B;
+  color: white;
+  font-size: 11px;
+  font-weight: 800;
+  border-radius: 3px;
+}
+
+.asesoria-celdas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3px;
+}
+
+.asesoria-celdas span {
+  height: 10px;
+  background: #DCEFE5;
+  border: 1px solid #C5E1D1;
+}
+
+.asesoria-grafica {
+  height: 38px;
+  display: flex;
+  align-items: end;
+  gap: 5px;
+  margin-top: 7px;
+}
+
+.asesoria-grafica i {
+  width: 12px;
+  background: #21865B;
+  border-radius: 2px 2px 0 0;
+}
+
+.asesoria-grafica i:nth-child(1) { height: 35%; }
+.asesoria-grafica i:nth-child(2) { height: 65%; }
+.asesoria-grafica i:nth-child(3) { height: 48%; }
+.asesoria-grafica i:nth-child(4) { height: 90%; }
+
+/* FICHA 4 - INSTALACIÓN DE SOFTWARE */
+
+.herramientas-concepto {
+  position: relative;
+  width: 280px;
+  height: 190px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.software-laptop {
+  position: relative;
+  width: 220px;
+  height: 145px;
+  transform: perspective(500px) rotateY(-8deg);
+}
+
+.software-pantalla {
+  width: 100%;
+  height: 125px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #f1f1f3;
+  border: 5px solid #64748B;
+  border-radius: 10px 10px 4px 4px;
+  box-shadow: 0 15px 30px rgba(23, 37, 84, 0.15);
+}
+
+.software-engranaje {
+  color: #64748B;
+  font-size: 42px;
+  line-height: 1;
+}
+
+.software-progreso {
+  width: 80%;
+  height: 7px;
+  overflow: hidden;
+  background: #64748B;
+  border-radius: 10px;
+}
+
+.software-progreso span {
+  display: block;
+  width: 65%;
+  height: 100%;
+  background: #94A3B8;
+  border-radius: 10px;
+}
+
+.software-texto {
+  color: #535e75;
+  font-size: 10px;
+}
+
+.software-base {
+  width: 112%;
+  height: 9px;
+  margin-left: -6%;
+  background: linear-gradient(#CBD5E1, #64748B);
+  border-radius: 2px 2px 10px 10px;
+}
+
+.software-icono {
+  position: absolute;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #FFFFFF;
+  color: var(--color-tecnologico);
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(23, 37, 84, 0.12);
+}
+
+.software-windows {
+  top: 5px;
+  right: 5px;
+}
+
+.software-office {
+  top: 55px;
+  right: -8px;
+  color: #E66A35;
+}
+
+.software-seguridad {
+  bottom: 0;
+  right: 15px;
+  background: #64748B;
+  color: white;
+}
+
+/* INFORMACIÓN DE LAS FICHAS */
 
 .proyecto-informacion {
   display: flex;
   justify-content: space-between;
+  align-items: flex-start;
   gap: 20px;
-  padding: 25px 5px;
+  padding: 24px 20px;
+  box-sizing: border-box;
+}
+
+.proyecto-informacion > div {
+  min-width: 0;
 }
 
 .proyecto-categoria {
+  display: block;
+  margin-bottom: 10px;
   color: var(--color-tecnologico);
   font-size: 10px;
   font-weight: 700;
@@ -307,92 +774,28 @@
 }
 
 .proyecto h3 {
-  margin: 10px 0;
-  font-size: 21px;
+  margin: 0 0 12px;
+  color: var(--color-marino);
+  font-family: var(--fuente-titulos);
+  font-size: 20px;
+  line-height: 1.35;
 }
 
 .proyecto-informacion p {
-  max-width: 480px;
+  margin: 0;
   color: var(--color-texto-secundario);
   font-size: 14px;
-  line-height: 1.8;
+  line-height: 1.7;
 }
 
 .proyecto-numero {
-  color: var(--color-azul);
-  font-family: var(--fuente-titulos);
-  font-size: 20px;
+  flex-shrink: 0;
+  color: #CBD5E1;
+  font-size: 24px;
   font-weight: 700;
 }
 
-/* PROYECTO 3 */
-.asesoria-concepto {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-}
-
-.asesoria-hoja {
-  width: 95px;
-  height: 125px;
-  padding: 20px 12px;
-  background: white;
-  box-shadow: 0 12px 30px rgba(23, 37, 84, 0.08);
-}
-
-.asesoria-hoja span {
-  display: block;
-  height: 5px;
-  margin-bottom: 12px;
-  background: #DCE5F5;
-}
-
-.asesoria-grafica {
-  height: 100px;
-  display: flex;
-  align-items: end;
-  gap: 8px;
-}
-
-.asesoria-grafica i {
-  width: 15px;
-  background: var(--color-azul);
-}
-
-.asesoria-grafica i:nth-child(1) { height: 35%; }
-.asesoria-grafica i:nth-child(2) { height: 65%; }
-.asesoria-grafica i:nth-child(3) { height: 45%; }
-.asesoria-grafica i:nth-child(4) { height: 90%; }
-
-/* PROYECTO 4 */
-.herramientas-concepto {
-  display: flex;
-  gap: 15px;
-  transform: rotate(-8deg);
-}
-
-.herramienta {
-  width: 65px;
-  height: 75px;
-  display: grid;
-  place-items: center;
-  background: white;
-  color: var(--color-tecnologico);
-  font-family: var(--fuente-titulos);
-  font-size: 25px;
-  font-weight: 700;
-  box-shadow: 0 12px 30px rgba(23, 37, 84, 0.08);
-}
-
-.herramienta-dos {
-  transform: translateY(-20px);
-  background: var(--color-tecnologico);
-  color: white;
-}
-
-.herramienta-tres {
-  transform: translateY(12px);
-}
+/* RESPONSIVE */
 
 @media (max-width: 850px) {
   .portafolio {
@@ -413,4 +816,46 @@
     margin-top: 0;
   }
 }
+
+@media (max-width: 480px) {
+  .portafolio {
+    padding: 65px 6%;
+  }
+
+  .portafolio h2 {
+    font-size: 32px;
+    letter-spacing: -1px;
+  }
+
+  .proyecto-visual {
+    min-height: 240px;
+  }
+
+  .proyecto-secundario .proyecto-visual {
+    min-height: 240px;
+  }
+
+  .web-concepto,
+  .digital-concepto {
+    width: 88%;
+  }
+
+  .asesoria-concepto {
+    transform: scale(0.9);
+  }
+
+  .herramientas-concepto {
+    transform: scale(0.9);
+  }
+
+  .proyecto-informacion {
+    gap: 12px;
+    padding: 20px 16px;
+  }
+
+  .proyecto h3 {
+    font-size: 19px;
+  }
+}
 </style>
+```

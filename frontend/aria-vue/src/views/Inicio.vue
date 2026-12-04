@@ -28,28 +28,33 @@
       </div>
     </div>
 
-    <div class="inicio-visual">
-      <div class="visual-linea"></div>
-      <div class="visual-circulo"></div>
-      <span class="visual-texto">MCH ARIA</span>
-      <span class="visual-numero">01 / 06</span>
-    </div>
-
   </section>
 </template>
 
 <style scoped>
 .inicio {
-  min-height: 620px;
+  min-height: 650px;
   padding: 100px 8%;
-  display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
+  display: flex;
   align-items: center;
-  gap: 60px;
+  position: relative;
   overflow: hidden;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 255, 255, 0.01),
+      rgba(255, 255, 255, 0.01)
+    ),
+    url('/src/assets/images/hero-aria.png');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .inicio-contenido {
+  position: relative;
+  z-index: 1;
   max-width: 650px;
 }
 
@@ -63,9 +68,9 @@
 }
 
 .inicio h1 {
-  font-size: clamp(38px, 5vw, 65px);
-  line-height: 1.12;
-  letter-spacing: -2px;
+  font-size: clamp(35px, 4.5vw, 58px);
+  line-height: 1.18;
+  letter-spacing: -1.5px;
   margin-bottom: 25px;
 }
 
@@ -108,63 +113,37 @@
   font-weight: 600;
 }
 
-.inicio-visual {
-  min-height: 360px;
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--color-superficie-hover);
-  overflow: hidden;
-}
-
-.visual-linea {
+/* Integración inferior */
+.inicio::after {
+  content: "";
   position: absolute;
-  width: 75%;
-  height: 75%;
-  border: 1px solid rgba(49, 87, 164, 0.25);
-  transform: rotate(45deg);
-}
-
-.visual-circulo {
-  width: 180px;
-  height: 180px;
-  border: 2px solid var(--color-azul);
-  border-radius: 50%;
-  position: relative;
-}
-
-.visual-texto {
-  position: absolute;
-  font-family: var(--fuente-titulos);
-  font-size: 25px;
-  font-weight: 800;
-  color: var(--color-marino);
-  letter-spacing: 3px;
-}
-
-.visual-numero {
-  position: absolute;
-  right: 20px;
-  bottom: 20px;
-  color: var(--color-secundario);
-  font-size: 11px;
-  letter-spacing: 2px;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 150px;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    #f1f5f9
+  );
 }
 
 @media (max-width: 850px) {
   .inicio {
-    grid-template-columns: 1fr;
-    padding: 70px 7%;
-    gap: 45px;
-  }
-
-  .inicio-visual {
-    min-height: 280px;
+    min-height: 600px;
+    padding: 80px 7%;
+    background-position: 60% center;
   }
 }
 
 @media (max-width: 480px) {
+  .inicio {
+    min-height: 580px;
+    padding: 65px 7%;
+    background-position: 65% center;
+  }
+
   .inicio h1 {
     letter-spacing: -1px;
   }
@@ -173,5 +152,54 @@
     align-items: flex-start;
     flex-direction: column;
   }
+}
+@media (max-width: 480px) {
+  .inicio {
+    min-height: 620px;
+    padding: 75px 7% 110px;
+    background-position: 96% center;
+  }
+
+  .inicio-contenido {
+    max-width: 100%;
+  }
+
+  .etiqueta {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+  }
+
+  .inicio h1 {
+    font-size: clamp(34px, 9vw, 42px);
+    line-height: 1.15;
+    letter-spacing: -1px;
+    margin-bottom: 20px;
+  }
+
+  .inicio-contenido p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .inicio-acciones {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 28px;
+  }
+
+  .boton-principal {
+    padding: 13px 18px;
+  }
+  .inicio-contenido {
+  background: rgba(255, 255, 255, 0.78);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.inicio-contenido p {
+  color: var(--color-marino);
+}
 }
 </style>

@@ -21,12 +21,12 @@
 <style scoped>
 .encabezado {
   width: 100%;
-  min-height: 88px;
-  padding: 20px 7%;
+  min-height: 72px;
+  padding: 14px 7%;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 30px;
+  gap: 24px;
   background: var(--color-blanco);
   border-bottom: 1px solid var(--color-borde);
 }
@@ -36,9 +36,9 @@
   display: inline-flex;
   align-items: center;
   font-family: var(--fuente-titulos);
-  font-size: 25px;
-  font-weight: 800;
-  letter-spacing: -1px;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
   white-space: nowrap;
 }
 
@@ -48,13 +48,13 @@
 
 .marca-aria {
   color: var(--color-tecnologico);
-  margin-left: 6px;
+  margin-left: 5px;
 }
 
 .marca-punto {
-  width: 6px;
-  height: 6px;
-  margin: -20px 0 0 3px;
+  width: 5px;
+  height: 5px;
+  margin: -17px 0 0 3px;
   border-radius: 50%;
   background: var(--color-azul);
 }
@@ -62,13 +62,13 @@
 .navegacion {
   display: flex;
   align-items: center;
-  gap: 30px;
+  gap: 25px;
 }
 
 .navegacion a {
   position: relative;
   color: var(--color-secundario);
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 500;
   transition: color 0.3s ease;
 }
@@ -78,10 +78,10 @@
 }
 
 .navegacion .enlace-contacto {
-  padding: 11px 20px;
+  padding: 9px 17px;
   color: var(--color-blanco);
   background: var(--color-tecnologico);
-  border-radius: 5px;
+  border-radius: 4px;
 }
 
 .navegacion .enlace-contacto:hover {
@@ -91,14 +91,40 @@
 
 @media (max-width: 850px) {
   .encabezado {
+    min-height: auto;
+    padding: 16px 5%;
     flex-direction: column;
-    gap: 20px;
+    gap: 15px;
   }
 
   .navegacion {
+    width: 100%;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 16px 22px;
+    gap: 13px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .encabezado {
+    padding: 14px 5%;
+    gap: 13px;
+  }
+
+  .marca {
+    font-size: 21px;
+  }
+
+  .navegacion {
+    gap: 12px 16px;
+  }
+
+  .navegacion a {
+    font-size: 12px;
+  }
+
+  .navegacion .enlace-contacto {
+    padding: 7px 12px;
   }
 }
 </style>
