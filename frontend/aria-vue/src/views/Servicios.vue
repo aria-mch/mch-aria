@@ -3,18 +3,26 @@
   <section id="servicios" class="servicios">
 
     <div class="servicios-encabezado">
-      <span class="etiqueta">QUÉ HACEMOS</span>
 
-      <h2>
-        Soluciones digitales
-        <span>para necesidades reales.</span>
-      </h2>
+      <div class="encabezado-titulo">
+        <span class="etiqueta">QUÉ HACEMOS</span>
 
-      <p>
-        Acompañamos a personas y pequeños negocios
-        con herramientas y servicios tecnológicos
-        que facilitan su trabajo diario.
-      </p>
+        <h2>
+          Soluciones digitales
+          <span>para necesidades reales.</span>
+        </h2>
+      </div>
+
+      <div class="encabezado-descripcion">
+        <span class="linea-decorativa"></span>
+
+        <p>
+          Acompañamos a personas y pequeños negocios
+          con herramientas y servicios tecnológicos
+          que facilitan su trabajo diario.
+        </p>
+      </div>
+
     </div>
 
     <div class="servicios-lista">
@@ -81,14 +89,25 @@
 </template>
 
 <style scoped>
+/* SECCIÓN */
+
 .servicios {
-  padding: 110px 8%;
+  padding: 35px 8% 100px;
   background: var(--color-superficie-hover);
 }
 
+/* ENCABEZADO EN DOS COLUMNAS */
+
 .servicios-encabezado {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: end;
+  gap: 70px;
+  margin-bottom: 55px;
+}
+
+.encabezado-titulo {
   max-width: 650px;
-  margin-bottom: 65px;
 }
 
 .etiqueta {
@@ -104,7 +123,7 @@
   font-size: clamp(32px, 4vw, 48px);
   line-height: 1.2;
   letter-spacing: -1.5px;
-  margin-bottom: 20px;
+  margin-bottom: 0;
 }
 
 .servicios h2 span {
@@ -112,12 +131,29 @@
   color: var(--color-tecnologico);
 }
 
-.servicios-encabezado p {
-  max-width: 520px;
+.encabezado-descripcion {
+  display: flex;
+  align-items: stretch;
+  gap: 20px;
+  padding-bottom: 7px;
+}
+
+.linea-decorativa {
+  display: block;
+  flex-shrink: 0;
+  width: 3px;
+  background: var(--color-azul);
+  border-radius: 5px;
+}
+
+.encabezado-descripcion p {
+  max-width: 430px;
   color: var(--color-texto-secundario);
   font-size: 16px;
-  line-height: 1.8;
+  line-height: 1.9;
 }
+
+/* LISTA DE SERVICIOS */
 
 .servicios-lista {
   border-top: 1px solid var(--color-borde);
@@ -168,14 +204,44 @@
   transform: translate(4px, -4px);
 }
 
+/* TABLET */
+
+@media (max-width: 850px) {
+  .servicios-encabezado {
+    grid-template-columns: 1fr 0.8fr;
+    gap: 35px;
+  }
+
+  .servicios h2 {
+    font-size: clamp(30px, 4vw, 40px);
+  }
+}
+
+/* CELULAR */
+
 @media (max-width: 600px) {
   .servicios {
-    padding: 75px 7%;
+    padding: 45px 7% 70px;
+  }
+
+  .servicios-encabezado {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-bottom: 40px;
+  }
+
+  .servicios h2 {
+    font-size: 34px;
+  }
+
+  .encabezado-descripcion p {
+    font-size: 14px;
   }
 
   .servicio {
     grid-template-columns: 35px 1fr;
     gap: 15px;
+    padding: 25px 5px;
   }
 
   .servicio-flecha {

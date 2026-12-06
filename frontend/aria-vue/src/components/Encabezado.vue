@@ -1,10 +1,12 @@
 
+<script setup>
+import logoAria from '../assets/images/ari-inicio.jpg'
+</script>
+
 <template>
   <header class="encabezado">
     <a href="#inicio" class="marca">
-      <span class="marca-mch">MCH</span>
-      <span class="marca-aria">ARIA</span>
-      <span class="marca-punto"></span>
+      <img :src="logoAria" alt="MCH Aria - Tecnología y Soluciones Digitales" />
     </a>
 
     <nav class="navegacion">
@@ -22,7 +24,7 @@
 .encabezado {
   width: 100%;
   min-height: 72px;
-  padding: 14px 7%;
+  padding: 12px 7%;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -32,31 +34,16 @@
 }
 
 .marca {
-  position: relative;
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  font-family: var(--fuente-titulos);
-  font-size: 23px;
-  font-weight: 700;
-  letter-spacing: -0.8px;
-  white-space: nowrap;
+  flex-shrink: 0;
 }
 
-.marca-mch {
-  color: var(--color-marino);
-}
-
-.marca-aria {
-  color: var(--color-tecnologico);
-  margin-left: 5px;
-}
-
-.marca-punto {
-  width: 5px;
-  height: 5px;
-  margin: -17px 0 0 3px;
-  border-radius: 50%;
-  background: var(--color-azul);
+.marca img {
+  display: block;
+  width: 155px;
+  height: 48px;
+  object-fit: contain;
 }
 
 .navegacion {
@@ -111,8 +98,9 @@
     gap: 13px;
   }
 
-  .marca {
-    font-size: 21px;
+  .marca img {
+    width: 145px;
+    height: 44px;
   }
 
   .navegacion {

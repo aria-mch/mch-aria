@@ -1,4 +1,8 @@
 
+<script setup>
+import logoAria from '../assets/images/aria-pie.png'
+</script>
+
 <template>
   <footer class="pie-pagina">
 
@@ -6,7 +10,10 @@
 
       <div class="pie-marca">
         <a href="#inicio" class="marca">
-          MCH <span>ARIA</span><i></i>
+          <img
+            :src="logoAria"
+            alt="MCH Aria - Tecnología y Soluciones Digitales"
+          />
         </a>
 
         <p>
@@ -61,24 +68,14 @@
 .marca {
   display: inline-flex;
   align-items: center;
-  color: white;
-  font-family: var(--fuente-titulos);
-  font-size: 26px;
-  font-weight: 800;
-  letter-spacing: -1px;
 }
 
-.marca span {
-  margin-left: 6px;
-  color: #80A9FF;
-}
-
-.marca i {
-  width: 6px;
-  height: 6px;
-  margin: -20px 0 0 3px;
-  border-radius: 50%;
-  background: #80A9FF;
+.marca img {
+  display: block;
+  width: 155px;
+  height: 55px;
+  object-fit: contain;
+  object-position: left center;
 }
 
 .pie-marca p {
@@ -143,6 +140,11 @@
 
   .pie-marca {
     grid-column: 1 / -1;
+  }
+
+  .marca img {
+    width: 145px;
+    height: 50px;
   }
 
   .pie-inferior {

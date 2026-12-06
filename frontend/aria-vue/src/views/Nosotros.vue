@@ -15,9 +15,10 @@
         soluciones tecnológicas y digitales para personas
         y pequeños negocios.
 
-        Buscamos comprender cada necesidad para proponer
-        alternativas útiles, funcionales y adecuadas
-        a cada situación.
+        Nos interesa comprender cada situación,
+        escuchar lo que nuestros clientes necesitan
+        y encontrar alternativas prácticas que aporten
+        valor a su día a día.
       </p>
     </div>
 
@@ -26,11 +27,10 @@
       <article class="principio">
         <span>01</span>
         <div>
-          <h3>Honestidad</h3>
+          <h3>Honestidad e integridad</h3>
           <p>
-            Ofrecemos soluciones de acuerdo con nuestras
-            capacidades y comunicamos con claridad
-            lo que podemos realizar.
+            Trabajamos con transparencia y claridad
+            sobre lo que podemos ofrecer y realizar.
           </p>
         </div>
       </article>
@@ -38,10 +38,10 @@
       <article class="principio">
         <span>02</span>
         <div>
-          <h3>Compromiso</h3>
+          <h3>Compromiso y responsabilidad</h3>
           <p>
-            Buscamos realizar cada trabajo con atención,
-            responsabilidad y cuidado en los detalles.
+            Realizamos cada trabajo con cuidado,
+            dedicación y responsabilidad.
           </p>
         </div>
       </article>
@@ -51,9 +51,8 @@
         <div>
           <h3>Atención personalizada</h3>
           <p>
-            Escuchamos las necesidades de cada cliente
-            para encontrar una solución adecuada,
-            sin ofrecer herramientas innecesarias.
+            Escuchamos a cada cliente para comprender
+            lo que necesita y ofrecerle una solución adecuada.
           </p>
         </div>
       </article>
@@ -63,9 +62,9 @@
         <div>
           <h3>Confianza y privacidad</h3>
           <p>
-            Tratamos la información y los equipos
-            de nuestros clientes con respeto
-            y responsabilidad.
+            Respetamos la información y los equipos
+            de nuestros clientes, procurando mantener
+            su privacidad.
           </p>
         </div>
       </article>
@@ -77,7 +76,7 @@
 
 <style scoped>
 .nosotros {
-  padding: 110px 8%;
+  padding: 80px 8% 45px;
   display: grid;
   grid-template-columns: 0.9fr 1.1fr;
   gap: 100px;
@@ -150,8 +149,8 @@
 @media (max-width: 850px) {
   .nosotros {
     grid-template-columns: 1fr;
-    gap: 50px;
-    padding: 80px 7%;
+    gap: 40px;
+    padding: 60px 7% 35px;
   }
 
   .nosotros-introduccion {

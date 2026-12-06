@@ -45,7 +45,7 @@
       rgba(255, 255, 255, 0.01),
       rgba(255, 255, 255, 0.01)
     ),
-    url('/src/assets/images/hero-aria.png');
+    url('/src/assets/images/inicio.png');
 
   background-size: cover;
   background-position: center;
@@ -157,7 +157,7 @@
   .inicio {
     min-height: 620px;
     padding: 75px 7% 110px;
-    background-position: 96% center;
+    background-position: 75% center;
   }
 
   .inicio-contenido {

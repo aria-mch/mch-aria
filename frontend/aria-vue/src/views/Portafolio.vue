@@ -1,4 +1,4 @@
-```vue
+
 <template>
   <section id="portafolio" class="portafolio">
 
@@ -215,7 +215,7 @@
 /* SECCIÓN GENERAL */
 
 .portafolio {
-  padding: 110px 8%;
+  padding: 45px 8% 100px;
 }
 
 .portafolio-encabezado {
@@ -795,11 +795,11 @@
   font-weight: 700;
 }
 
-/* RESPONSIVE */
+/* TABLET */
 
 @media (max-width: 850px) {
   .portafolio {
-    padding: 80px 7%;
+    padding: 55px 7% 75px;
   }
 
   .portafolio-encabezado {
@@ -817,9 +817,11 @@
   }
 }
 
+/* CELULAR */
+
 @media (max-width: 480px) {
   .portafolio {
-    padding: 65px 6%;
+    padding: 45px 6% 60px;
   }
 
   .portafolio h2 {
@@ -858,4 +860,3 @@
   }
 }
 </style>
-```

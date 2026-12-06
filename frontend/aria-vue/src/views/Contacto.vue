@@ -4,6 +4,7 @@ import { ref } from 'vue'
 
 const nombre = ref('')
 const correo = ref('')
+const telefono = ref('')
 const servicio = ref('')
 const mensaje = ref('')
 
@@ -15,7 +16,9 @@ function enviarFormulario() {
 <template>
   <section id="contacto" class="contacto">
 
+    <!-- PRESENTACIÓN -->
     <div class="contacto-encabezado">
+
       <span class="etiqueta">ESTAMOS PARA AYUDARTE</span>
 
       <h2>
@@ -23,7 +26,7 @@ function enviarFormulario() {
         <span>tu próximo proyecto.</span>
       </h2>
 
-      <p>
+      <p class="contacto-introduccion">
         Cada proyecto comienza con una idea.
         Cuéntanos qué necesitas y exploremos
         juntos una solución adecuada.
@@ -37,66 +40,95 @@ function enviarFormulario() {
           para ti.
         </p>
       </div>
+
+      <div class="contacto-detalle">
+        <span class="detalle-linea"></span>
+        <span class="detalle-linea"></span>
+        <span class="detalle-linea"></span>
+      </div>
+
     </div>
 
+    <!-- FORMULARIO -->
     <div class="contacto-formulario">
-      <h3>Cuéntanos sobre tu proyecto</h3>
 
-      <p class="formulario-descripcion">
-        Completa los siguientes datos para conocer
-        un poco más sobre lo que necesitas.
-      </p>
+      <div class="formulario-encabezado">
+        <span class="formulario-etiqueta">CUÉNTANOS</span>
+        <h3>Cuéntanos sobre tu proyecto</h3>
 
-      <form @submit.prevent="enviarFormulario">
+        <p class="formulario-descripcion">
+          Completa los siguientes datos para conocer
+          un poco más sobre lo que necesitas.
+        </p>
+      </div>
+
+      <form id="formulario-solicitud" @submit.prevent="enviarFormulario">
+
+        <div class="campos-principales">
+
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              v-model="nombre"
+              placeholder="¿Cómo te llamas?"
+              required
+            >
+          </div>
+
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input
+              type="email"
+              id="correo"
+              name="correo"
+              v-model="correo"
+              placeholder="ejemplo@correo.com"
+              required
+            >
+          </div>
+
+        </div>
 
         <div class="campo">
-          <label for="nombre">Nombre</label>
+          <label for="telefono">Teléfono</label>
           <input
-            id="nombre"
-            v-model="nombre"
-            type="text"
-            placeholder="¿Cómo te llamas?"
-            required
+            type="tel"
+            id="telefono"
+            name="telefono"
+            v-model="telefono"
+            placeholder="Tu número de contacto"
           >
         </div>
 
         <div class="campo">
-          <label for="correo">Correo electrónico</label>
-          <input
-            id="correo"
-            v-model="correo"
-            type="email"
-            placeholder="ejemplo@correo.com"
+          <label for="id_servicio">Servicio de interés</label>
+          <select
+            id="id_servicio"
+            name="id_servicio"
+            v-model="servicio"
             required
           >
-        </div>
-
-        <div class="campo">
-          <label for="servicio">¿Qué servicio te interesa?</label>
-          <select id="servicio" v-model="servicio" required>
-            <option value="" disabled>Selecciona una opción</option>
-            <option value="Desarrollo web">Desarrollo web</option>
-            <option value="Formateo de laptops">Formateo de laptops</option>
-            <option value="Instalación de programas">Instalación de programas</option>
-            <option value="Asesorías digitales">Asesorías digitales</option>
-            <option value="Otro">Otro / No estoy seguro</option>
+            <option value="" disabled>Selecciona un servicio</option>
           </select>
         </div>
 
         <div class="campo">
-          <label for="mensaje">Cuéntanos un poco más</label>
+          <label for="mensaje">Cuéntanos qué necesitas</label>
           <textarea
             id="mensaje"
+            name="mensaje"
             v-model="mensaje"
             rows="5"
             placeholder="Describe brevemente qué necesitas..."
-            required
           ></textarea>
         </div>
 
         <button type="submit" class="boton-enviar">
-          Enviar mensaje
-          <span>→</span>
+          <span>Enviar solicitud</span>
+          <span class="boton-flecha">→</span>
         </button>
 
         <p class="formulario-nota">
@@ -104,28 +136,35 @@ function enviarFormulario() {
         </p>
 
       </form>
+
     </div>
 
   </section>
 </template>
 
 <style scoped>
+/* SECCIÓN */
+
 .contacto {
-  padding: 110px 8%;
+  position: relative;
+  padding: 100px 8% 35px;
   display: grid;
   grid-template-columns: 0.9fr 1.1fr;
-  align-items: start;
-  gap: 100px;
+  align-items: center;
+  gap: 85px;
+  background: #F8FAFC;
 }
 
+/* PRESENTACIÓN */
+
 .contacto-encabezado {
-  position: sticky;
-  top: 40px;
+  position: relative;
+  padding: 20px 0;
 }
 
 .etiqueta {
   display: block;
-  margin-bottom: 20px;
+  margin-bottom: 22px;
   color: var(--color-tecnologico);
   font-size: 12px;
   font-weight: 700;
@@ -133,10 +172,12 @@ function enviarFormulario() {
 }
 
 .contacto h2 {
+  max-width: 520px;
   font-size: clamp(35px, 4vw, 52px);
   line-height: 1.2;
   letter-spacing: -1.5px;
-  margin-bottom: 25px;
+  margin: 0 0 25px;
+  color: var(--color-marino);
 }
 
 .contacto h2 span {
@@ -144,7 +185,8 @@ function enviarFormulario() {
   color: var(--color-tecnologico);
 }
 
-.contacto-encabezado > p {
+.contacto-introduccion {
+  max-width: 450px;
   color: var(--color-texto-secundario);
   font-size: 16px;
   line-height: 1.9;
@@ -154,36 +196,101 @@ function enviarFormulario() {
   display: flex;
   gap: 18px;
   align-items: stretch;
-  margin-top: 45px;
+  max-width: 410px;
+  margin-top: 40px;
+  padding: 20px 22px;
+  background: white;
+  border: 1px solid #E2E8F0;
+  border-radius: 5px;
 }
 
 .mensaje-linea {
   width: 3px;
   flex-shrink: 0;
-  background: var(--gradiente);
+  background: var(--color-azul);
+  border-radius: 5px;
 }
 
 .contacto-mensaje p {
+  margin: 0;
   color: var(--color-secundario);
   font-size: 14px;
   line-height: 1.8;
 }
 
+/* DETALLE GRÁFICO */
+
+.contacto-detalle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 45px;
+}
+
+.detalle-linea {
+  display: block;
+  height: 3px;
+  border-radius: 5px;
+  background: var(--color-azul);
+}
+
+.detalle-linea:nth-child(1) {
+  width: 48px;
+}
+
+.detalle-linea:nth-child(2) {
+  width: 25px;
+  opacity: 0.55;
+}
+
+.detalle-linea:nth-child(3) {
+  width: 12px;
+  opacity: 0.3;
+}
+
+/* TARJETA DEL FORMULARIO */
+
 .contacto-formulario {
-  padding: 40px;
-  background: var(--color-superficie-hover);
+  padding: 42px;
+  background:white;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  box-shadow: 0 12px 35px rgba(23, 37, 84, 0.06);
+}
+
+.formulario-encabezado {
+  margin-bottom: 30px;
+}
+
+.formulario-etiqueta {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--color-tecnologico);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
 }
 
 .contacto-formulario h3 {
-  font-size: 23px;
-  margin-bottom: 10px;
+  margin: 0 0 10px;
+  color: var(--color-marino);
+  font-size: 24px;
+  line-height: 1.3;
 }
 
 .formulario-descripcion {
+  margin: 0;
   color: var(--color-texto-secundario);
   font-size: 14px;
   line-height: 1.7;
-  margin-bottom: 30px;
+}
+
+/* CAMPOS */
+
+.campos-principales {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
 }
 
 .campo {
@@ -191,6 +298,7 @@ function enviarFormulario() {
   flex-direction: column;
   gap: 9px;
   margin-bottom: 22px;
+  min-width: 0;
 }
 
 .campo label {
@@ -203,26 +311,36 @@ function enviarFormulario() {
 .campo select,
 .campo textarea {
   width: 100%;
-  padding: 13px 15px;
-  border: 1px solid var(--color-borde);
-  border-radius: 3px;
+  box-sizing: border-box;
+  padding: 14px 15px;
+  border: 1px solid #DCE3ED;
+  border-radius: 5px;
   outline: none;
   color: var(--color-texto);
-  background: white;
+  background: #FAFCFF;
   font-family: var(--fuente-texto);
   font-size: 14px;
-  transition: border-color 0.3s ease;
+  transition: border-color 0.25s ease, background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.campo input,
+.campo select {
+  min-height: 48px;
 }
 
 .campo input:focus,
 .campo select:focus,
 .campo textarea:focus {
   border-color: var(--color-tecnologico);
+  background: white;
+  box-shadow: 0 0 0 3px rgba(75, 131, 232, 0.10);
 }
 
 .campo textarea {
   resize: vertical;
-  min-height: 120px;
+  min-height: 125px;
+  line-height: 1.6;
 }
 
 .campo input::placeholder,
@@ -230,53 +348,113 @@ function enviarFormulario() {
   color: #94A3B8;
 }
 
+/* BOTÓN */
+
 .boton-enviar {
   width: 100%;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 15px 20px;
+  padding: 16px 20px;
   border: none;
-  border-radius: 3px;
+  border-radius: 5px;
   background: var(--color-tecnologico);
   color: white;
   font-family: var(--fuente-texto);
   font-size: 14px;
   font-weight: 600;
   cursor: pointer;
-  transition: background 0.3s ease;
+  transition: background 0.3s ease, transform 0.3s ease;
 }
 
 .boton-enviar:hover {
   background: var(--color-azul);
+  transform: translateY(-2px);
 }
 
-.boton-enviar span {
-  font-size: 20px;
+.boton-flecha {
+  font-size: 21px;
+  transition: transform 0.3s ease;
 }
+
+.boton-enviar:hover .boton-flecha {
+  transform: translateX(4px);
+}
+
+/* NOTA */
 
 .formulario-nota {
-  margin-top: 18px;
+  margin: 18px 0 0;
   color: var(--color-secundario);
   font-size: 11px;
   text-align: center;
 }
 
-@media (max-width: 850px) {
+/* TABLET */
+
+@media (max-width: 1000px) {
   .contacto {
-    grid-template-columns: 1fr;
-    gap: 50px;
-    padding: 80px 7%;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 45px;
+    padding: 80px 6%;
   }
 
-  .contacto-encabezado {
-    position: static;
+  .contacto-formulario {
+    padding: 32px;
+  }
+
+  .campos-principales {
+    grid-template-columns: 1fr;
+    gap: 0;
   }
 }
 
-@media (max-width: 500px) {
+/* CELULAR */
+
+@media (max-width: 750px) {
+  .contacto {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 70px 7%;
+  }
+
+  .contacto-encabezado {
+    padding: 0;
+  }
+
+  .contacto h2 {
+    font-size: 38px;
+  }
+
+  .contacto-introduccion {
+    font-size: 15px;
+  }
+
+  .contacto-mensaje {
+    margin-top: 28px;
+  }
+
+  .contacto-detalle {
+    margin-top: 25px;
+  }
+
   .contacto-formulario {
-    padding: 25px 20px;
+    padding: 28px 22px;
+  }
+
+  .campos-principales {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+
+@media (max-width: 400px) {
+  .contacto h2 {
+    font-size: 33px;
+  }
+
+  .contacto-formulario {
+    padding: 24px 17px;
   }
 }
 </style>

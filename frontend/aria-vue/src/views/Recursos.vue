@@ -2,21 +2,27 @@
 <template>
   <section id="recursos" class="recursos">
 
+    <!-- ENCABEZADO -->
     <div class="recursos-encabezado">
-      <span class="etiqueta">APRENDE Y EXPLORA</span>
 
-      <h2>
-        Conocimiento que
-        <span>impulsa nuevas ideas.</span>
-      </h2>
+      <div class="recursos-titulo">
+        <span class="etiqueta">APRENDE Y EXPLORA</span>
 
-      <p>
+        <h2>
+          Conocimiento que
+          <span>impulsa nuevas ideas.</span>
+        </h2>
+      </div>
+
+      <p class="recursos-descripcion">
         Compartimos contenido y herramientas que
         te ayudarán a descubrir nuevas posibilidades
         y aprovechar mejor la tecnología.
       </p>
+
     </div>
 
+    <!-- LISTA DE RECURSOS -->
     <div class="recursos-lista">
 
       <article class="recurso">
@@ -85,6 +91,7 @@
 
     </div>
 
+    <!-- CIERRE -->
     <div class="recursos-pie">
       <p>
         ¿Hay algún tema que te gustaría aprender?
@@ -96,14 +103,34 @@
 </template>
 
 <style scoped>
+/* SECCIÓN */
+
 .recursos {
-  padding: 110px 8%;
+  padding: 75px 8% 90px;
   background: var(--color-superficie-hover);
 }
 
+/* ENCABEZADO: TÍTULO IZQUIERDA Y DESCRIPCIÓN DERECHA */
+
 .recursos-encabezado {
-  max-width: 650px;
-  margin-bottom: 65px;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 100px;
+  align-items: end;
+  margin-bottom: 55px;
+}
+
+.recursos-descripcion {
+  max-width: 520px;
+  margin: 0;
+  color: var(--color-texto-secundario);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.recursos-titulo {
+  max-width: 550px;
+  text-align: left;
 }
 
 .etiqueta {
@@ -119,7 +146,7 @@
   font-size: clamp(32px, 4vw, 48px);
   line-height: 1.2;
   letter-spacing: -1.5px;
-  margin-bottom: 20px;
+  margin: 0;
 }
 
 .recursos h2 span {
@@ -127,12 +154,7 @@
   color: var(--color-tecnologico);
 }
 
-.recursos-encabezado > p {
-  max-width: 520px;
-  color: var(--color-texto-secundario);
-  font-size: 16px;
-  line-height: 1.8;
-}
+/* LISTA DE RECURSOS */
 
 .recursos-lista {
   border-top: 1px solid var(--color-borde);
@@ -153,6 +175,8 @@
   padding-right: 20px;
   background: rgba(255, 255, 255, 0.75);
 }
+
+/* ICONOS */
 
 .recurso-icono {
   position: relative;
@@ -215,9 +239,19 @@
   background: var(--color-azul);
 }
 
-.icono-ideas i:nth-child(1) { height: 45%; }
-.icono-ideas i:nth-child(2) { height: 75%; }
-.icono-ideas i:nth-child(3) { height: 100%; }
+.icono-ideas i:nth-child(1) {
+  height: 45%;
+}
+
+.icono-ideas i:nth-child(2) {
+  height: 75%;
+}
+
+.icono-ideas i:nth-child(3) {
+  height: 100%;
+}
+
+/* CONTENIDO */
 
 .recurso-tipo {
   color: var(--color-tecnologico);
@@ -233,6 +267,7 @@
 
 .recurso-contenido p {
   max-width: 550px;
+  margin: 0;
   color: var(--color-texto-secundario);
   font-size: 14px;
   line-height: 1.7;
@@ -246,12 +281,14 @@
   white-space: nowrap;
 }
 
+/* CIERRE */
+
 .recursos-pie {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 20px;
-  margin-top: 45px;
+  margin-top: 35px;
 }
 
 .recursos-pie p {
@@ -264,20 +301,61 @@
   color: var(--color-tecnologico);
   font-size: 14px;
   font-weight: 600;
+  text-decoration: none;
 }
 
 .recursos-pie a:hover {
   color: var(--color-azul);
 }
 
+/* TABLET */
+
+@media (max-width: 900px) {
+  .recursos-encabezado {
+    gap: 45px;
+  }
+
+  .recurso {
+    grid-template-columns: 90px 1fr auto;
+    gap: 20px;
+  }
+}
+
+/* CELULAR */
+
 @media (max-width: 700px) {
   .recursos {
-    padding: 80px 7%;
+    padding: 60px 7% 70px;
+  }
+
+  .recursos-encabezado {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-bottom: 40px;
+  }
+
+  .recursos-titulo {
+    grid-row: 1;
+  }
+
+  .recursos-descripcion {
+    grid-row: 2;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .etiqueta {
+    margin-bottom: 15px;
+  }
+
+  .recursos h2 {
+    font-size: 34px;
   }
 
   .recurso {
     grid-template-columns: 75px 1fr;
     gap: 18px;
+    padding: 25px 5px;
   }
 
   .recurso-icono {
@@ -292,6 +370,7 @@
   .recursos-pie {
     align-items: flex-start;
     flex-direction: column;
+    gap: 12px;
   }
 }
 </style>
