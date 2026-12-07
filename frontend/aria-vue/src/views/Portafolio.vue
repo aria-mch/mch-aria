@@ -103,14 +103,17 @@
 
         <div class="proyecto-informacion">
           <div>
-            <span class="proyecto-categoria">SERVICIO</span>
+            <span class="proyecto-categoria">EXPERIENCIA EN PROYECTOS</span>
             <h3>Sitios web informativos</h3>
             <p>
-              Desarrollo de sitios web para presentar
-              información, servicios y medios de contacto
-              de personas y pequeños negocios.
+              Experiencia en el desarrollo de sitios web
+              informativos para comunicar ideas, presentar
+              contenidos y facilitar el acceso a información
+              principalmente de ámbito educativo.
             </p>
+            
           </div>
+
           <span class="proyecto-numero">02</span>
         </div>
       </article>
@@ -121,6 +124,7 @@
           <span class="visual-etiqueta">03 / ASESORÍA DIGITAL</span>
 
           <div class="asesoria-concepto">
+
             <div class="asesoria-documento">
               <div class="asesoria-documento-cabecera">
                 DOC
@@ -150,19 +154,44 @@
                 <i></i>
               </div>
             </div>
+
+            <!-- VENTANA DE PROGRAMACIÓN -->
+            <div class="asesoria-programacion">
+              <div class="programacion-cabecera">
+                <span></span>
+                <span></span>
+                <span></span>
+                <small>CODE</small>
+              </div>
+
+              <div class="programacion-contenido">
+                <span class="codigo-linea codigo-comentario">// Código</span>
+                <span class="codigo-linea codigo-uno"></span>
+                <span class="codigo-linea codigo-dos"></span>
+                <span class="codigo-linea codigo-tres"></span>
+              </div>
+            </div>
+
           </div>
         </div>
 
         <div class="proyecto-informacion">
           <div>
-            <span class="proyecto-categoria">SERVICIO</span>
+            <span class="proyecto-categoria">EXPERIENCIA DOCENTE</span>
             <h3>Asesorías en herramientas digitales</h3>
             <p>
-              Orientación práctica en herramientas como
-              Word y Excel para resolver dudas y facilitar
-              actividades académicas y profesionales.
+              Más de cuatro años de experiencia docente,
+              brindando orientación práctica para resolver
+              dudas y aprovechar las herramientas digitales
+              en actividades académicas y profesionales.
             </p>
+            <ul class="proyecto-lista">
+              <li>Uso de Word y Excel.</li>
+              <li>Matemáticas, TIC y Estadística.</li>
+              <li>Acompañamiento para distintos niveles educativos.</li>
+            </ul>
           </div>
+
           <span class="proyecto-numero">03</span>
         </div>
       </article>
@@ -195,19 +224,70 @@
 
         <div class="proyecto-informacion">
           <div>
-            <span class="proyecto-categoria">SERVICIO</span>
+            <span class="proyecto-categoria">EXPERIENCIA TÉCNICA</span>
             <h3>Instalación y configuración de programas</h3>
             <p>
-              Instalación y configuración de programas
-              de acuerdo con las necesidades de cada
-              usuario y las características de su equipo.
+              Mantenimiento de equipos mediante el formateo,
+              la instalación y configuración de programas,
+              considerando las necesidades de cada usuario.
             </p>
+        
           </div>
+
           <span class="proyecto-numero">04</span>
         </div>
       </article>
 
     </div>
+
+    <!-- PROYECTOS PUBLICADOS -->
+    <div class="proyectos-publicados">
+
+      <div class="publicados-encabezado">
+        <div>
+          <span class="proyectos-etiqueta">TRABAJOS EN LÍNEA</span>
+          <h3>Proyectos publicados</h3>
+        </div>
+
+        <span class="publicados-contador">01 PROYECTO</span>
+      </div>
+
+      <div class="publicados-lista">
+
+        <article class="proyecto-publicado">
+
+          <div class="publicado-icono">
+            <span>01</span>
+          </div>
+
+          <div class="publicado-informacion">
+            <span class="publicado-tipo">PROYECTO EDUCATIVO</span>
+            <h4>Test vocacional FGS</h4>
+            <p>
+              Herramienta web interactiva para apoyar la exploración
+              de intereses vocacionales mediante un formulario digital.
+            </p>
+          </div>
+
+          <a
+            class="publicado-enlace"
+            href="https://marigvtic.github.io/test-form-vocacional-fgs/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Ver proyecto Test vocacional FGS"
+          >
+            Ver proyecto
+            <span>↗</span>
+          </a>
+
+        </article>
+
+        <!-- Para agregar otro proyecto publicado,
+             duplica el bloque .proyecto-publicado. -->
+
+      </div>
+    </div>
+
   </section>
 </template>
 
@@ -650,6 +730,85 @@
 .asesoria-grafica i:nth-child(3) { height: 48%; }
 .asesoria-grafica i:nth-child(4) { height: 90%; }
 
+/* VENTANA DE PROGRAMACIÓN */
+
+.asesoria-programacion {
+  position: absolute;
+  z-index: 2;
+  right: 48px;
+  bottom: 0;
+  width: 125px;
+  height: 82px;
+  overflow: hidden;
+  background: #172554;
+  border: 3px solid white;
+  border-radius: 6px;
+  box-shadow: 0 12px 25px rgba(23, 37, 84, 0.2);
+  transform: rotate(-4deg);
+}
+
+.programacion-cabecera {
+  height: 20px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 7px;
+  background: #3157A4;
+}
+
+.programacion-cabecera > span {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #CBD5E1;
+}
+
+.programacion-cabecera small {
+  margin-left: auto;
+  color: #E2E8F0;
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.programacion-contenido {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 9px 10px;
+}
+
+.codigo-linea {
+  display: block;
+  height: 4px;
+  border-radius: 4px;
+}
+
+.codigo-comentario {
+  width: 45%;
+  height: auto;
+  color: #94A3B8;
+  font-size: 7px;
+  line-height: 1;
+}
+
+.codigo-uno {
+  width: 75%;
+  background: #4B83E8;
+}
+
+.codigo-dos {
+  width: 55%;
+  margin-left: 12px;
+  background: #A5B4FC;
+}
+
+.codigo-tres {
+  width: 65%;
+  margin-left: 12px;
+  background: #67D5C2;
+}
+
 /* FICHA 4 - INSTALACIÓN DE SOFTWARE */
 
 .herramientas-concepto {
@@ -785,7 +944,27 @@
   margin: 0;
   color: var(--color-texto-secundario);
   font-size: 14px;
-  line-height: 1.7;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+/* LISTAS DE EXPERIENCIA */
+
+.proyecto-lista {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--color-texto-secundario);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.proyecto-lista li {
+  padding-left: 3px;
+  margin-bottom: 3px;
+}
+
+.proyecto-lista li::marker {
+  color: var(--color-azul);
 }
 
 .proyecto-numero {
@@ -794,6 +973,140 @@
   font-size: 24px;
   font-weight: 700;
 }
+
+/* PROYECTOS PUBLICADOS */
+
+.proyectos-publicados {
+  margin-top: 55px;
+  padding: 30px 32px;
+  background: #F8FAFC;
+  border: 1px solid var(--color-borde);
+  border-radius: 8px;
+}
+
+.publicados-encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.proyectos-etiqueta {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--color-tecnologico);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.publicados-encabezado h3 {
+  margin: 0;
+  color: var(--color-marino);
+  font-size: 21px;
+}
+
+.publicados-contador {
+  color: var(--color-secundario);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.publicados-lista {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.proyecto-publicado {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #E2E8F0;
+  border-radius: 6px;
+}
+
+
+.publicado-icono {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: #EAF1FC;
+  border-radius: 6px;
+  color: var(--color-tecnologico);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.publicado-informacion {
+  flex: 1;
+  min-width: 0;
+}
+
+.publicado-tipo {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--color-secundario);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.publicado-informacion h4 {
+  margin: 0 0 6px;
+  color: var(--color-marino);
+  font-size: 16px;
+}
+
+.publicado-informacion p {
+  margin: 0;
+  color: var(--color-texto-secundario);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.publicado-enlace {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  color: var(--color-tecnologico);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: gap 0.2s ease;
+}
+
+.publicado-enlace:hover {
+  gap: 13px;
+}
+
+/* INTERACCIÓN - PROYECTOS PUBLICADOS */
+
+.proyecto-publicado {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .proyecto-publicado:hover {
+    transform: translateY(-5px);
+    border-color: #B8CCED;
+    box-shadow: 0 12px 28px rgba(23, 37, 84, 0.10);
+  }
+
+  .proyecto-publicado:hover .publicado-enlace {
+    gap: 13px;
+  }
+}
+
 
 /* TABLET */
 
@@ -818,6 +1131,32 @@
 }
 
 /* CELULAR */
+
+@media (max-width: 600px) {
+  .proyectos-publicados {
+    margin-top: 35px;
+    padding: 22px 16px;
+  }
+
+  .publicados-encabezado {
+    align-items: flex-start;
+  }
+
+  .proyecto-publicado {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 16px;
+  }
+
+  .publicado-informacion {
+    flex-basis: calc(100% - 65px);
+  }
+
+  .publicado-enlace {
+    margin-left: 62px;
+  }
+}
 
 @media (max-width: 480px) {
   .portafolio {
@@ -844,6 +1183,10 @@
 
   .asesoria-concepto {
     transform: scale(0.9);
+  }
+
+  .asesoria-programacion {
+    right: 35px;
   }
 
   .herramientas-concepto {

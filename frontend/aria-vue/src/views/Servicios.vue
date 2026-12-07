@@ -73,10 +73,11 @@
         <span class="servicio-numero">04</span>
 
         <div class="servicio-contenido">
-          <h3>Asesorías digitales</h3>
+          <h3>Asesorías</h3>
           <p>
-            Orientación práctica para aprovechar herramientas
-            como Word y Excel en tus actividades.
+            Orientación y acompañamiento en herramientas digitales, 
+            matemáticas y otras áreas de conocimiento, de acuerdo con
+             las necesidades académicas y profesionales de cada persona.
           </p>
         </div>
 
@@ -192,6 +193,7 @@
   color: var(--color-texto-secundario);
   font-size: 14px;
   line-height: 1.7;
+  text-align: justify;
 }
 
 .servicio-flecha {

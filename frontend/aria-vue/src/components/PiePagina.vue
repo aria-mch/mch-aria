@@ -8,6 +8,7 @@ import logoAria from '../assets/images/aria-pie.png'
 
     <div class="pie-contenido">
 
+      <!-- MARCA -->
       <div class="pie-marca">
         <a href="#inicio" class="marca">
           <img
@@ -22,6 +23,7 @@ import logoAria from '../assets/images/aria-pie.png'
         </p>
       </div>
 
+      <!-- NAVEGACIÓN -->
       <div class="pie-enlaces">
         <h3>Explora</h3>
         <a href="#inicio">Inicio</a>
@@ -30,6 +32,7 @@ import logoAria from '../assets/images/aria-pie.png'
         <a href="#portafolio">Portafolio</a>
       </div>
 
+      <!-- INFORMACIÓN -->
       <div class="pie-enlaces">
         <h3>Conoce más</h3>
         <a href="#recursos">Recursos</a>
@@ -37,8 +40,45 @@ import logoAria from '../assets/images/aria-pie.png'
         <a href="#contacto">Contacto</a>
       </div>
 
+      <!-- REDES SOCIALES -->
+      <div class="pie-redes">
+        <h3>Síguenos</h3>
+
+        <a
+          href="https://www.instagram.com/mch.aria.dig/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="red-social"
+          aria-label="Visitar Instagram de MCH Aria"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="19"
+            height="19"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/>
+          </svg>
+
+          <span>@mch.aria.dig</span>
+          <span class="red-social-flecha">↗</span>
+        </a>
+
+        <p class="pie-redes-descripcion">
+          Conoce nuestros proyectos y novedades.
+        </p>
+      </div>
+
     </div>
 
+    <!-- PIE INFERIOR -->
     <div class="pie-inferior">
       <p>
         © {{ new Date().getFullYear() }} MCH Aria.
@@ -52,18 +92,24 @@ import logoAria from '../assets/images/aria-pie.png'
 </template>
 
 <style scoped>
+/* FOOTER */
+
 .pie-pagina {
   padding: 65px 8% 25px;
   background: var(--color-marino);
   color: white;
 }
 
+/* CONTENIDO PRINCIPAL */
+
 .pie-contenido {
   display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr;
-  gap: 60px;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 45px;
   padding-bottom: 50px;
 }
+
+/* MARCA */
 
 .marca {
   display: inline-flex;
@@ -86,6 +132,8 @@ import logoAria from '../assets/images/aria-pie.png'
   line-height: 1.8;
 }
 
+/* ENLACES */
+
 .pie-enlaces {
   display: flex;
   flex-direction: column;
@@ -93,21 +141,77 @@ import logoAria from '../assets/images/aria-pie.png'
   gap: 13px;
 }
 
-.pie-enlaces h3 {
-  margin-bottom: 8px;
+.pie-enlaces h3,
+.pie-redes h3 {
+  margin: 0 0 8px;
   color: white;
   font-size: 15px;
+  font-weight: 600;
 }
 
 .pie-enlaces a {
   color: #CBD5E1;
   font-size: 13px;
+  text-decoration: none;
   transition: color 0.3s ease;
 }
 
 .pie-enlaces a:hover {
   color: #80A9FF;
 }
+
+/* REDES SOCIALES */
+
+.pie-redes {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.red-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  margin-top: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  color: #CBD5E1;
+  font-size: 13px;
+  text-decoration: none;
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.red-social-flecha {
+  margin-left: 5px;
+  color: #80A9FF;
+  transition: transform 0.3s ease;
+}
+
+.red-social:hover {
+  color: white;
+  border-color: #80A9FF;
+  background: rgba(255, 255, 255, 0.07);
+  transform: translateY(-3px);
+}
+
+.red-social:hover .red-social-flecha {
+  transform: translate(2px, -2px);
+}
+
+.pie-redes-descripcion {
+  max-width: 200px;
+  margin-top: 14px;
+  color: #CBD5E1;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* PIE INFERIOR */
 
 .pie-inferior {
   display: flex;
@@ -124,9 +228,29 @@ import logoAria from '../assets/images/aria-pie.png'
   font-size: 12px;
 }
 
+.pie-inferior a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
 .pie-inferior a:hover {
   color: white;
 }
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .pie-contenido {
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 35px;
+  }
+
+  .pie-redes {
+    grid-column: 2 / -1;
+  }
+}
+
+/* CELULAR */
 
 @media (max-width: 700px) {
   .pie-pagina {
@@ -135,7 +259,7 @@ import logoAria from '../assets/images/aria-pie.png'
 
   .pie-contenido {
     grid-template-columns: 1fr 1fr;
-    gap: 35px;
+    gap: 35px 25px;
   }
 
   .pie-marca {
@@ -145,6 +269,10 @@ import logoAria from '../assets/images/aria-pie.png'
   .marca img {
     width: 145px;
     height: 50px;
+  }
+
+  .pie-redes {
+    grid-column: 1 / -1;
   }
 
   .pie-inferior {

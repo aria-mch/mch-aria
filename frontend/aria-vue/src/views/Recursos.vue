@@ -25,7 +25,14 @@
     <!-- LISTA DE RECURSOS -->
     <div class="recursos-lista">
 
-      <article class="recurso">
+      <!-- GUÍAS PRÁCTICAS -->
+      <a
+        href="https://drive.google.com/drive/folders/11BygEZA_lg9ECl3FsSJuTBIpEmLkYNTT"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="recurso recurso-enlace"
+        aria-label="Abrir guías prácticas en Google Drive"
+      >
         <div class="recurso-icono">
           <span>01</span>
           <div class="icono-documento">
@@ -44,10 +51,19 @@
           </p>
         </div>
 
-        <span class="recurso-estado">PRÓXIMAMENTE</span>
-      </article>
+        <span class="recurso-estado">
+          CONSULTAR GUÍAS ↗
+        </span>
+      </a>
 
-      <article class="recurso">
+      <!-- TUTORIALES -->
+      <a
+        href="https://www.youtube.com/channel/UC92CG5TTp0d36UIspfvGZ8A"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="recurso recurso-enlace"
+        aria-label="Visitar el canal de tutoriales de MCH Aria en YouTube"
+      >
         <div class="recurso-icono">
           <span>02</span>
           <div class="icono-play">
@@ -64,9 +80,12 @@
           </p>
         </div>
 
-        <span class="recurso-estado">PRÓXIMAMENTE</span>
-      </article>
+        <span class="recurso-estado">
+          VER TUTORIALES ↗
+        </span>
+      </a>
 
+      <!-- RECOMENDACIONES -->
       <article class="recurso">
         <div class="recurso-icono">
           <span>03</span>
@@ -91,6 +110,44 @@
 
     </div>
 
+    <!-- NOVEDADES Y PUBLICACIONES -->
+    <div class="novedades">
+
+      <div class="novedades-encabezado">
+        <div>
+          <span class="etiqueta">MCH ARIA · ACTUALIDAD</span>
+          <h3>Lo que está pasando en Aria</h3>
+          <p>
+            Noticias, actividades y proyectos que queremos
+            compartir contigo.
+          </p>
+        </div>
+
+        <span class="novedades-icono">
+          <i></i>
+          <i></i>
+          <i></i>
+        </span>
+      </div>
+
+      <div class="novedades-contenido">
+        <span class="novedades-numero">01</span>
+
+        <div>
+          <span class="novedades-tipo">PRÓXIMAMENTE</span>
+          <h4>Aquí encontrarás nuestras novedades</h4>
+          <p>
+            Estamos preparando este espacio para compartir
+            próximas actividades, proyectos y noticias
+            de MCH Aria.
+          </p>
+        </div>
+
+        <span class="novedades-flecha">↗</span>
+      </div>
+
+    </div>
+
     <!-- CIERRE -->
     <div class="recursos-pie">
       <p>
@@ -103,6 +160,7 @@
 </template>
 
 <style scoped>
+
 /* SECCIÓN */
 
 .recursos {
@@ -110,7 +168,7 @@
   background: var(--color-superficie-hover);
 }
 
-/* ENCABEZADO: TÍTULO IZQUIERDA Y DESCRIPCIÓN DERECHA */
+/* ENCABEZADO */
 
 .recursos-encabezado {
   display: grid;
@@ -170,10 +228,28 @@
   transition: background 0.3s ease, padding 0.3s ease;
 }
 
+/* ENLACES DE RECURSOS */
+
+.recurso-enlace {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.recurso-enlace:focus-visible {
+  outline: 2px solid var(--color-tecnologico);
+  outline-offset: -2px;
+  border-radius: 6px;
+}
+
 .recurso:hover {
   padding-left: 20px;
   padding-right: 20px;
   background: rgba(255, 255, 255, 0.75);
+}
+
+.recurso-enlace:hover .recurso-estado {
+  color: var(--color-tecnologico);
 }
 
 /* ICONOS */
@@ -279,6 +355,145 @@
   font-weight: 700;
   letter-spacing: 1px;
   white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+/* NOVEDADES Y PUBLICACIONES */
+
+.novedades {
+  margin-top: 65px;
+  padding: 38px 42px;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 18px;
+}
+
+/* ENCABEZADO DE NOVEDADES */
+
+.novedades-encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.novedades-encabezado h3 {
+  margin: 12px 0 10px;
+  color: #172554;
+  font-family: 'Inter', sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.6px;
+}
+
+.novedades-encabezado p {
+  max-width: 570px;
+  margin: 0;
+  color: #64748B;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ICONO DECORATIVO */
+
+.novedades-icono {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.novedades-icono i {
+  display: block;
+  width: 7px;
+  height: 28px;
+  border-radius: 5px;
+  background: #4B83E8;
+  opacity: 0.8;
+}
+
+.novedades-icono i:nth-child(2) {
+  height: 42px;
+  background: #3157A4;
+}
+
+.novedades-icono i:nth-child(3) {
+  height: 19px;
+  background: #94B5F0;
+}
+
+/* PUBLICACIÓN DESTACADA */
+
+.novedades-contenido {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 25px 28px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.novedades-numero {
+  color: #4B83E8;
+  font-family: 'Inter', sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.novedades-tipo {
+  color: #3157A4;
+  font-family: 'Inter', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.novedades-contenido h4 {
+  margin: 7px 0;
+  color: #172554;
+  font-family: 'Inter', sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.novedades-contenido p {
+  margin: 0;
+  color: #64748B;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.novedades-flecha {
+  margin-left: auto;
+  color: #3157A4;
+  font-size: 23px;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+/* INTERACCIÓN */
+
+@media (hover: hover) and (pointer: fine) {
+  .novedades-contenido:hover {
+    transform: translateY(-4px);
+    border-color: #B8CCED;
+    box-shadow: 0 10px 24px rgba(23, 37, 84, 0.07);
+  }
+
+  .novedades-contenido:hover .novedades-flecha {
+    transform: translate(4px, -4px);
+  }
 }
 
 /* CIERRE */
@@ -373,4 +588,63 @@
     gap: 12px;
   }
 }
+
+/* RESPONSIVE DE NOVEDADES */
+
+@media (max-width: 768px) {
+  .novedades {
+    margin-top: 45px;
+    padding: 28px 22px;
+  }
+
+  .novedades-encabezado {
+    gap: 15px;
+  }
+
+  .novedades-encabezado h3 {
+    font-size: 22px;
+  }
+
+  .novedades-encabezado p {
+    font-size: 13px;
+  }
+
+  .novedades-contenido {
+    gap: 16px;
+    padding: 22px 18px;
+  }
+
+  .novedades-numero {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .novedades {
+    padding: 24px 17px;
+  }
+
+  .novedades-icono {
+    display: none;
+  }
+
+  .novedades-contenido {
+    align-items: flex-start;
+    gap: 13px;
+    padding: 20px 15px;
+  }
+
+  .novedades-numero {
+    font-size: 22px;
+  }
+
+  .novedades-contenido h4 {
+    font-size: 15px;
+  }
+
+  .novedades-contenido p {
+    font-size: 12px;
+  }
+}
+
 </style>
