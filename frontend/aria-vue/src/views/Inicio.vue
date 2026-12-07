@@ -45,11 +45,16 @@
       rgba(255, 255, 255, 0.01),
       rgba(255, 255, 255, 0.01)
     ),
-    url('/src/assets/images/inicio.png');
+    url('/src/assets/images/inicio2.jpeg');
 
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+}
+.inicio h1,
+.inicio h1 span,
+.inicio-contenido p {
+  color: #FFFFFF;
 }
 
 .inicio-contenido {
@@ -61,7 +66,7 @@
 .etiqueta {
   display: inline-block;
   margin-bottom: 25px;
-  color: var(--color-tecnologico);
+  color: white;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 2px;
@@ -76,12 +81,12 @@
 
 .inicio h1 span {
   display: block;
-  color: var(--color-tecnologico);
+  color: white;
 }
 
 .inicio-contenido p {
   max-width: 500px;
-  color: var(--color-texto-secundario);
+  color:white;
   font-size: 17px;
   line-height: 1.8;
 }
@@ -108,7 +113,7 @@
 }
 
 .boton-secundario {
-  color: var(--color-marino);
+  color: white;
   font-size: 14px;
   font-weight: 600;
 }
@@ -157,7 +162,7 @@
   .inicio {
     min-height: 620px;
     padding: 75px 7% 110px;
-    background-position: 75% center;
+    background-position: 89% center;
   }
 
   .inicio-contenido {
@@ -193,13 +198,13 @@
     padding: 13px 18px;
   }
   .inicio-contenido {
-  background: rgba(255, 255, 255, 0.78);
+  background: rgba(53, 92, 150, 0.62);
   padding: 20px;
   border-radius: 8px;
 }
 
 .inicio-contenido p {
-  color: var(--color-marino);
+  color: white;
 }
 }
 </style>
