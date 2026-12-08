@@ -6,8 +6,8 @@
       <span class="etiqueta">SOBRE MCH ARIA</span>
 
       <h2>
-        Tecnología que responde
-        <span>a necesidades reales.</span>
+        	Tecnología con propósito y 
+        <span>compromiso.</span>
       </h2>
 
       <p>

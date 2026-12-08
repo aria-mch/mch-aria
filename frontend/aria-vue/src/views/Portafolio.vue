@@ -6,8 +6,8 @@
       <div>
         <span class="etiqueta">NUESTRO TRABAJO</span>
         <h2>
-          Soluciones digitales
-          <span>para necesidades reales.</span>
+          Ideas, proyectos y
+          <span>resultados.</span>
         </h2>
       </div>
 
