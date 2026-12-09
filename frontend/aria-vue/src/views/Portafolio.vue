@@ -184,11 +184,6 @@
               dudas y aprovechar las herramientas digitales
               en actividades académicas y profesionales.
             </p>
-            <ul class="proyecto-lista">
-              <li>Uso de Word y Excel.</li>
-              <li>Matemáticas, TIC y Estadística.</li>
-              <li>Acompañamiento para distintos niveles educativos.</li>
-            </ul>
           </div>
 
           <span class="proyecto-numero">03</span>

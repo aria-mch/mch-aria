@@ -4,62 +4,32 @@ import { ref } from 'vue'
 
 const preguntaActiva = ref(null)
 
-const categorias = [
+const preguntas = [
   {
-    numero: '01',
-    titulo: 'Desarrollo web',
-    descripcion: 'Sitios y soluciones digitales',
-    icono: '01',
-    preguntas: [
-      {
-        pregunta: '¿Qué tipo de sitios web desarrolla MCH Aria?',
-        respuesta: 'Desarrollamos sitios web informativos para presentar negocios, servicios, proyectos e información en internet. Cada propuesta se revisa de acuerdo con las necesidades y características del cliente.'
-      },
-      {
-        pregunta: '¿Puedo solicitar un sitio web para mi negocio?',
-        respuesta: 'Sí. Podemos desarrollar un sitio web que ayude a presentar tu negocio, mostrar tus servicios y fortalecer tu presencia en internet. Revisaremos tus necesidades para definir una propuesta adecuada.'
-      }
-    ]
+    pregunta: '¿Cómo puedo solicitar un servicio?',
+    respuesta: 'Puedes contactarnos a través de nuestras redes sociales. Cuéntanos qué necesitas y nos comunicaremos contigo para revisar los detalles.'
   },
   {
-    numero: '02',
-    titulo: 'Servicios tecnológicos',
-    descripcion: 'Software y asesorías digitales',
-    icono: '02',
-    preguntas: [
-      {
-        pregunta: '¿Qué otros servicios ofrece MCH Aria?',
-        respuesta: 'Ofrecemos formateo de laptops, instalación y configuración de programas y asesorías digitales en herramientas como Word y Excel. Buscamos soluciones de acuerdo con las necesidades de cada persona.'
-      },
-      {
-        pregunta: '¿MCH realiza reparación física de laptops?',
-        respuesta: 'No. MCH Aria se especializa en servicios de software, configuración de programas y asesorías digitales. No ofrecemos reparación física de componentes.'
-      }
-    ]
+    pregunta: '¿En qué lugares ofrecen atención?',
+    respuesta: 'Brindamos atención presencial en Jerez, Zacatecas y Calera, previa coordinación. También ofrecemos asesorías y atención en línea para los servicios que lo permiten.'
   },
   {
-    numero: '03',
-    titulo: 'Atención y cotizaciones',
-    descripcion: 'Proceso, costos y confianza',
-    icono: '03',
-    preguntas: [
-      {
-        pregunta: '¿Cómo puedo solicitar un servicio y conocer su costo?',
-        respuesta: 'Puedes contactarnos mediante el formulario del sitio web. Cuéntanos qué necesitas y revisaremos los detalles para proporcionarte una cotización. El costo y el tiempo de trabajo dependerán de las características de cada solicitud.'
-      },
-      {
-        pregunta: '¿Cómo se protege mi información?',
-        respuesta: 'Tratamos la información proporcionada y los datos a los que tengamos acceso durante un servicio con respeto, responsabilidad y privacidad. Antes de comenzar, podemos aclarar los aspectos relacionados con el manejo de tu información.'
-      }
-    ]
+    pregunta: '¿Cómo puedo conocer el costo de un servicio?',
+    respuesta: 'Cada solicitud se revisa de acuerdo con sus características y alcance. Después de conocer lo que necesitas, te proporcionaremos una cotización.'
+  },
+  {
+    pregunta: '¿Puedo solicitar un servicio que no aparece en la página?',
+    respuesta: '¡Claro! Puedes contarnos qué necesitas a través de nuestras redes sociales. Revisaremos tu solicitud para determinar si podemos ayudarte.'
+  },
+  {
+    pregunta: '¿Cómo manejan mi información y mis equipos?',
+    respuesta: 'Trabajamos con responsabilidad y respeto por la privacidad de nuestros clientes y la información a la que podamos tener acceso durante la prestación de un servicio.'
   }
 ]
 
-function cambiarPregunta(categoria, indice) {
-  const identificador = `${categoria}-${indice}`
-
+function cambiarPregunta(indice) {
   preguntaActiva.value =
-    preguntaActiva.value === identificador ? null : identificador
+    preguntaActiva.value === indice ? null : indice
 }
 </script>
 
@@ -79,65 +49,39 @@ function cambiarPregunta(categoria, indice) {
       </div>
 
       <p>
-        Información útil para conocer nuestros servicios,
+        Información útil para conocer nuestra atención,
         resolver tus dudas y dar el primer paso.
       </p>
 
     </div>
 
-    <!-- CATEGORÍAS -->
-    <div class="faq-categorias">
+    <!-- TARJETA DE PREGUNTAS -->
+    <div class="faq-contenedor">
 
-      <article
-        v-for="(categoria, indiceCategoria) in categorias"
-        :key="categoria.numero"
-        class="faq-categoria"
-      >
+      <div class="faq-tarjeta">
 
-        <!-- ENCABEZADO DE CATEGORÍA -->
-        <div class="categoria-encabezado">
-
-          <div class="categoria-icono">
-            <span>{{ categoria.numero }}</span>
+        <div class="faq-tarjeta-encabezado">
+          <div>
+            <span class="faq-subtitulo">INFORMACIÓN GENERAL</span>
+            <h3>Lo que necesitas saber</h3>
           </div>
-
-          <div class="categoria-titulo">
-            <span class="categoria-numero">
-              CATEGORÍA {{ categoria.numero }}
-            </span>
-
-            <h3>{{ categoria.titulo }}</h3>
-
-            <p>{{ categoria.descripcion }}</p>
-          </div>
-
-          <div class="categoria-lineas">
-            <span></span>
-            <span></span>
-            <span></span>
-          </div>
-
         </div>
 
-        <!-- PREGUNTAS -->
         <div class="faq-lista">
 
           <div
-            v-for="(item, indicePregunta) in categoria.preguntas"
-            :key="indicePregunta"
+            v-for="(item, indice) in preguntas"
+            :key="indice"
             class="faq-item"
-            :class="{
-              activa: preguntaActiva === `${indiceCategoria}-${indicePregunta}`
-            }"
+            :class="{ activa: preguntaActiva === indice }"
           >
 
             <button
               class="faq-pregunta"
               type="button"
-              :aria-expanded="
-                preguntaActiva === `${indiceCategoria}-${indicePregunta}`
-              "
-              @click="cambiarPregunta(indiceCategoria, indicePregunta)"
+              :aria-expanded="preguntaActiva === indice"
+              :aria-controls="`respuesta-${indice}`"
+              @click="cambiarPregunta(indice)"
             >
 
               <span class="faq-texto">
@@ -145,17 +89,14 @@ function cambiarPregunta(categoria, indice) {
               </span>
 
               <span class="faq-icono">
-                {{
-                  preguntaActiva === `${indiceCategoria}-${indicePregunta}`
-                    ? '−'
-                    : '+'
-                }}
+                {{ preguntaActiva === indice ? '−' : '+' }}
               </span>
 
             </button>
 
             <div
-              v-if="preguntaActiva === `${indiceCategoria}-${indicePregunta}`"
+              v-if="preguntaActiva === indice"
+              :id="`respuesta-${indice}`"
               class="faq-respuesta"
             >
               <p>{{ item.respuesta }}</p>
@@ -165,7 +106,7 @@ function cambiarPregunta(categoria, indice) {
 
         </div>
 
-      </article>
+      </div>
 
     </div>
 
@@ -176,9 +117,13 @@ function cambiarPregunta(categoria, indice) {
         <span>Estamos para ayudarte.</span>
       </div>
 
-      <a href="#contacto">
-        Hablemos de tu proyecto
-        <span>→</span>
+      <a
+        href="https://www.instagram.com/mch.aria.dig/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Escríbenos por Instagram
+        <span>↗</span>
       </a>
     </div>
 
@@ -186,21 +131,26 @@ function cambiarPregunta(categoria, indice) {
 </template>
 
 <style scoped>
-/* SECCIÓN */
+
+/* =================================
+   SECCIÓN
+================================= */
 
 .faq {
   padding: 55px 8% 100px;
   background: #F8FAFC;
 }
 
-/* ENCABEZADO */
+/* =================================
+   ENCABEZADO
+================================= */
 
 .faq-encabezado {
   display: grid;
   grid-template-columns: 1fr 0.8fr;
   align-items: end;
   gap: 70px;
-  margin-bottom: 65px;
+  margin-bottom: 50px;
 }
 
 .etiqueta {
@@ -235,65 +185,39 @@ function cambiarPregunta(categoria, indice) {
   line-height: 1.9;
 }
 
-/* CATEGORÍAS */
+/* =================================
+   CONTENEDOR
+================================= */
 
-.faq-categorias {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px;
-  align-items: start;
+.faq-contenedor {
+  max-width: 950px;
+  margin: 0 auto;
 }
 
-.faq-categoria {
+.faq-tarjeta {
   padding: 30px;
   background: white;
   border: 1px solid #E2E8F0;
   border-radius: 7px;
-  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  transition: box-shadow 0.3s ease;
 }
 
-.faq-categoria:hover {
+.faq-tarjeta:hover {
   box-shadow: 0 10px 30px rgba(23, 37, 84, 0.05);
 }
 
-/* CATEGORÍA DESTACADA */
+/* =================================
+   ENCABEZADO DE TARJETA
+================================= */
 
-.faq-categoria:first-child {
-  grid-column: 1 / -1;
-}
-
-/* ENCABEZADO DE CATEGORÍA */
-
-.categoria-encabezado {
+.faq-tarjeta-encabezado {
   display: flex;
   align-items: center;
-  gap: 18px;
   padding-bottom: 25px;
   border-bottom: 1px solid #E8EDF4;
 }
 
-.categoria-icono {
-  width: 55px;
-  height: 55px;
-  flex-shrink: 0;
-  display: grid;
-  place-items: center;
-  background: #EFF5FF;
-  border-radius: 6px;
-}
-
-.categoria-icono span {
-  color: var(--color-tecnologico);
-  font-family: var(--fuente-texto);
-  font-size: 16px;
-  font-weight: 700;
-}
-
-.categoria-titulo {
-  min-width: 0;
-}
-
-.categoria-numero {
+.faq-subtitulo {
   color: var(--color-tecnologico);
   font-family: var(--fuente-texto);
   font-size: var(--tamano-etiqueta);
@@ -301,21 +225,16 @@ function cambiarPregunta(categoria, indice) {
   letter-spacing: 1.5px;
 }
 
-.categoria-titulo h3 {
-  margin: 5px 0;
+.faq-tarjeta-encabezado h3 {
+  margin: 7px 0 0;
   color: var(--color-marino);
   font-family: var(--fuente-titulos);
   font-size: var(--tamano-h3);
 }
 
-.categoria-titulo p {
-  margin: 0;
-  color: var(--color-texto-secundario);
-  font-family: var(--fuente-texto);
-  font-size: var(--tamano-texto);
-}
-
-/* PREGUNTAS */
+/* =================================
+   PREGUNTAS
+================================= */
 
 .faq-lista {
   padding-top: 8px;
@@ -369,8 +288,13 @@ function cambiarPregunta(categoria, indice) {
   line-height: 1;
 }
 
+/* =================================
+   RESPUESTAS
+================================= */
+
 .faq-respuesta {
   padding: 0 35px 20px 2px;
+  animation: aparecer 0.25s ease;
 }
 
 .faq-respuesta p {
@@ -382,14 +306,29 @@ function cambiarPregunta(categoria, indice) {
   text-align: justify;
 }
 
-/* CIERRE */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =================================
+   CIERRE
+================================= */
 
 .faq-pie {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 25px;
-  margin-top: 50px;
+  max-width: 950px;
+  margin: 35px auto 0;
   padding: 28px 32px;
   background: white;
   border: 1px solid #E2E8F0;
@@ -430,7 +369,9 @@ function cambiarPregunta(categoria, indice) {
   font-size: 21px;
 }
 
-/* TABLET */
+/* =================================
+   TABLET
+================================= */
 
 @media (max-width: 850px) {
   .faq {
@@ -440,17 +381,11 @@ function cambiarPregunta(categoria, indice) {
   .faq-encabezado {
     gap: 35px;
   }
-
-  .faq-categorias {
-    grid-template-columns: 1fr;
-  }
-
-  .faq-categoria:first-child {
-    grid-column: auto;
-  }
 }
 
-/* CELULAR */
+/* =================================
+   CELULAR
+================================= */
 
 @media (max-width: 600px) {
   .faq {
@@ -463,21 +398,8 @@ function cambiarPregunta(categoria, indice) {
     margin-bottom: 40px;
   }
 
-  .faq-categorias {
-    gap: 18px;
-  }
-
-  .faq-categoria {
+  .faq-tarjeta {
     padding: 22px 18px;
-  }
-
-  .categoria-icono {
-    width: 45px;
-    height: 45px;
-  }
-
-  .categoria-lineas {
-    display: none;
   }
 
   .faq-pregunta {
@@ -489,10 +411,15 @@ function cambiarPregunta(categoria, indice) {
     padding-right: 20px;
   }
 
+  .faq-respuesta p {
+    text-align: left;
+  }
+
   .faq-pie {
     align-items: flex-start;
     flex-direction: column;
     padding: 23px;
   }
 }
+
 </style>
