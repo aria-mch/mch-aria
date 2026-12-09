@@ -1,4 +1,3 @@
-
 <template>
   <section id="recursos" class="recursos">
 
@@ -26,13 +25,7 @@
     <div class="recursos-lista">
 
       <!-- GUÍAS PRÁCTICAS -->
-      <a
-        href="https://drive.google.com/drive/folders/11BygEZA_lg9ECl3FsSJuTBIpEmLkYNTT"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="recurso recurso-enlace"
-        aria-label="Abrir guías prácticas en Google Drive"
-      >
+      <article class="recurso">
         <div class="recurso-icono">
           <span>01</span>
           <div class="icono-documento">
@@ -51,19 +44,11 @@
           </p>
         </div>
 
-        <span class="recurso-estado">
-          CONSULTAR GUÍAS ↗
-        </span>
-      </a>
+        <span class="recurso-estado">PRÓXIMAMENTE</span>
+      </article>
 
       <!-- TUTORIALES -->
-      <a
-        href="https://www.youtube.com/channel/UC92CG5TTp0d36UIspfvGZ8A"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="recurso recurso-enlace"
-        aria-label="Visitar el canal de tutoriales de MCH Aria en YouTube"
-      >
+      <article class="recurso">
         <div class="recurso-icono">
           <span>02</span>
           <div class="icono-play">
@@ -80,10 +65,8 @@
           </p>
         </div>
 
-        <span class="recurso-estado">
-          VER TUTORIALES ↗
-        </span>
-      </a>
+        <span class="recurso-estado">PRÓXIMAMENTE</span>
+      </article>
 
       <!-- RECOMENDACIONES -->
       <article class="recurso">
