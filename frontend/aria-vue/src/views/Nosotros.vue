@@ -6,7 +6,7 @@
       <span class="etiqueta">SOBRE MCH ARIA</span>
 
       <h2>
-        	Tecnología con propósito y 
+        Tecnología con propósito y
         <span>compromiso.</span>
       </h2>
 
@@ -88,17 +88,23 @@
   top: 40px;
 }
 
+/* ETIQUETA */
+
 .etiqueta {
   display: block;
   margin-bottom: 20px;
   color: var(--color-tecnologico);
-  font-size: 12px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-etiqueta);
   font-weight: 700;
   letter-spacing: 2px;
 }
 
+/* TÍTULO PRINCIPAL */
+
 .nosotros h2 {
-  font-size: clamp(32px, 4vw, 48px);
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-h2);
   line-height: 1.2;
   letter-spacing: -1.5px;
   margin-bottom: 25px;
@@ -109,12 +115,18 @@
   color: var(--color-tecnologico);
 }
 
+/* DESCRIPCIÓN */
+
 .nosotros-introduccion > p {
   color: var(--color-texto-secundario);
-  font-size: 16px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.9;
   white-space: pre-line;
+  text-align: justify;
 }
+
+/* PRINCIPIOS */
 
 .nosotros-principios {
   border-top: 1px solid var(--color-borde);
@@ -131,20 +143,27 @@
 .principio > span {
   color: var(--color-azul);
   font-family: var(--fuente-titulos);
-  font-size: 15px;
+  font-size: var(--tamano-boton);
   font-weight: 700;
+  text-align: justify;
 }
 
 .principio h3 {
-  font-size: 19px;
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-h3);
   margin-bottom: 9px;
+  text-align: justify;
 }
 
 .principio p {
   color: var(--color-texto-secundario);
-  font-size: 14px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.8;
+  text-align: justify;
 }
+
+/* RESPONSIVE */
 
 @media (max-width: 850px) {
   .nosotros {

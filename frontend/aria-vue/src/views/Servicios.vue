@@ -75,9 +75,9 @@
         <div class="servicio-contenido">
           <h3>Asesorías</h3>
           <p>
-            Orientación y acompañamiento en herramientas digitales, 
+            Orientación y acompañamiento en herramientas digitales,
             matemáticas y otras áreas de conocimiento, de acuerdo con
-             las necesidades académicas y profesionales de cada persona.
+            las necesidades académicas y profesionales de cada persona.
           </p>
         </div>
 
@@ -90,14 +90,19 @@
 </template>
 
 <style scoped>
-/* SECCIÓN */
+
+/* =================================
+   SECCIÓN
+================================= */
 
 .servicios {
   padding: 35px 8% 100px;
   background: var(--color-superficie-hover);
 }
 
-/* ENCABEZADO EN DOS COLUMNAS */
+/* =================================
+   ENCABEZADO
+================================= */
 
 .servicios-encabezado {
   display: grid;
@@ -115,13 +120,14 @@
   display: block;
   margin-bottom: 20px;
   color: var(--color-tecnologico);
-  font-size: 12px;
+  font-size: var(--tamano-etiqueta);
   font-weight: 700;
   letter-spacing: 2px;
 }
 
 .servicios h2 {
-  font-size: clamp(32px, 4vw, 48px);
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-h2);
   line-height: 1.2;
   letter-spacing: -1.5px;
   margin-bottom: 0;
@@ -150,11 +156,14 @@
 .encabezado-descripcion p {
   max-width: 430px;
   color: var(--color-texto-secundario);
-  font-size: 16px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.9;
 }
 
-/* LISTA DE SERVICIOS */
+/* =================================
+   LISTA DE SERVICIOS
+================================= */
 
 .servicios-lista {
   border-top: 1px solid var(--color-borde);
@@ -184,14 +193,16 @@
 }
 
 .servicio-contenido h3 {
-  font-size: 20px;
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-h3);
   margin-bottom: 8px;
 }
 
 .servicio-contenido p {
   max-width: 650px;
   color: var(--color-texto-secundario);
-  font-size: 14px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.7;
   text-align: justify;
 }
@@ -206,22 +217,25 @@
   transform: translate(4px, -4px);
 }
 
-/* TABLET */
+/* =================================
+   TABLET
+================================= */
 
 @media (max-width: 850px) {
+
   .servicios-encabezado {
     grid-template-columns: 1fr 0.8fr;
     gap: 35px;
   }
 
-  .servicios h2 {
-    font-size: clamp(30px, 4vw, 40px);
-  }
 }
 
-/* CELULAR */
+/* =================================
+   CELULAR
+================================= */
 
 @media (max-width: 600px) {
+
   .servicios {
     padding: 45px 7% 70px;
   }
@@ -232,12 +246,8 @@
     margin-bottom: 40px;
   }
 
-  .servicios h2 {
-    font-size: 34px;
-  }
-
   .encabezado-descripcion p {
-    font-size: 14px;
+    font-size: var(--tamano-texto);
   }
 
   .servicio {
@@ -250,8 +260,6 @@
     display: none;
   }
 
-  .servicio-contenido h3 {
-    font-size: 17px;
-  }
 }
+
 </style>

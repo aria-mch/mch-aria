@@ -145,14 +145,16 @@ const instagram = 'https://www.instagram.com/mch.aria.dig/'
   display: block;
   margin-bottom: 22px;
   color: var(--color-tecnologico);
-  font-size: 12px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-etiqueta);
   font-weight: 700;
   letter-spacing: 2px;
 }
 
 .contacto h2 {
   max-width: 520px;
-  font-size: clamp(35px, 4vw, 52px);
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-h2);
   line-height: 1.2;
   letter-spacing: -1.5px;
   margin: 0 0 25px;
@@ -167,7 +169,8 @@ const instagram = 'https://www.instagram.com/mch.aria.dig/'
 .contacto-introduccion {
   max-width: 450px;
   color: var(--color-texto-secundario);
-  font-size: 16px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.9;
 }
 
@@ -192,8 +195,9 @@ const instagram = 'https://www.instagram.com/mch.aria.dig/'
 
 .contacto-mensaje p {
   margin: 0;
-  color: var(--color-secundario);
-  font-size: 14px;
+  color: var(--color-texto-secundario);
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.8;
 }
 
@@ -245,7 +249,8 @@ const instagram = 'https://www.instagram.com/mch.aria.dig/'
   display: block;
   margin-bottom: 14px;
   color: var(--color-tecnologico);
-  font-size: 10px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-etiqueta);
   font-weight: 700;
   letter-spacing: 1.8px;
 }
@@ -253,14 +258,16 @@ const instagram = 'https://www.instagram.com/mch.aria.dig/'
 .contacto-tarjeta h3 {
   margin: 0 0 12px;
   color: var(--color-marino);
-  font-size: 25px;
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-h3);
   line-height: 1.4;
 }
 
 .tarjeta-encabezado p {
   margin: 0;
   color: var(--color-texto-secundario);
-  font-size: 14px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.8;
 }
 
@@ -316,13 +323,15 @@ const instagram = 'https://www.instagram.com/mch.aria.dig/'
 
 .contacto-enlace-texto strong {
   color: var(--color-marino);
-  font-size: 14px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-boton);
   font-weight: 600;
 }
 
 .contacto-enlace-texto small {
   color: var(--color-texto-secundario);
-  font-size: 12px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-etiqueta);
 }
 
 .contacto-flecha {
@@ -353,8 +362,9 @@ const instagram = 'https://www.instagram.com/mch.aria.dig/'
 
 .tarjeta-nota {
   margin: 22px 0 0;
-  color: var(--color-secundario);
-  font-size: 12px;
+  color: var(--color-texto-secundario);
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-etiqueta);
   line-height: 1.7;
   text-align: center;
 }
@@ -386,14 +396,6 @@ const instagram = 'https://www.instagram.com/mch.aria.dig/'
     padding: 0;
   }
 
-  .contacto h2 {
-    font-size: 38px;
-  }
-
-  .contacto-introduccion {
-    font-size: 15px;
-  }
-
   .contacto-mensaje {
     margin-top: 28px;
   }
@@ -408,10 +410,6 @@ const instagram = 'https://www.instagram.com/mch.aria.dig/'
 }
 
 @media (max-width: 400px) {
-  .contacto h2 {
-    font-size: 33px;
-  }
-
   .contacto-tarjeta {
     padding: 24px 17px;
   }
@@ -420,10 +418,6 @@ const instagram = 'https://www.instagram.com/mch.aria.dig/'
   .contacto-ubicacion {
     gap: 11px;
     padding: 15px;
-  }
-
-  .contacto-enlace-texto strong {
-    font-size: 13px;
   }
 }
 </style>

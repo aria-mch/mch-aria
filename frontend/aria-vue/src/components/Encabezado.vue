@@ -21,6 +21,8 @@ import logoAria from '../assets/images/ari-inicio.jpg'
 </template>
 
 <style scoped>
+/* ENCABEZADO */
+
 .encabezado {
   width: 100%;
   min-height: 72px;
@@ -32,6 +34,8 @@ import logoAria from '../assets/images/ari-inicio.jpg'
   background: var(--color-blanco);
   border-bottom: 1px solid var(--color-borde);
 }
+
+/* LOGO */
 
 .marca {
   display: flex;
@@ -46,6 +50,8 @@ import logoAria from '../assets/images/ari-inicio.jpg'
   object-fit: contain;
 }
 
+/* NAVEGACIÓN */
+
 .navegacion {
   display: flex;
   align-items: center;
@@ -55,7 +61,8 @@ import logoAria from '../assets/images/ari-inicio.jpg'
 .navegacion a {
   position: relative;
   color: var(--color-secundario);
-  font-size: 13px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-boton);
   font-weight: 500;
   transition: color 0.3s ease;
 }
@@ -63,6 +70,8 @@ import logoAria from '../assets/images/ari-inicio.jpg'
 .navegacion a:hover {
   color: var(--color-tecnologico);
 }
+
+/* BOTÓN CONTACTO */
 
 .navegacion .enlace-contacto {
   padding: 9px 17px;
@@ -75,6 +84,8 @@ import logoAria from '../assets/images/ari-inicio.jpg'
   background: var(--color-azul);
   color: var(--color-blanco);
 }
+
+/* TABLET */
 
 @media (max-width: 850px) {
   .encabezado {
@@ -92,6 +103,8 @@ import logoAria from '../assets/images/ari-inicio.jpg'
   }
 }
 
+/* CELULAR */
+
 @media (max-width: 480px) {
   .encabezado {
     padding: 14px 5%;
@@ -105,10 +118,6 @@ import logoAria from '../assets/images/ari-inicio.jpg'
 
   .navegacion {
     gap: 12px 16px;
-  }
-
-  .navegacion a {
-    font-size: 12px;
   }
 
   .navegacion .enlace-contacto {

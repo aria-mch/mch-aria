@@ -207,7 +207,8 @@ function cambiarPregunta(categoria, indice) {
   display: block;
   margin-bottom: 20px;
   color: var(--color-tecnologico);
-  font-size: 12px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-etiqueta);
   font-weight: 700;
   letter-spacing: 2px;
 }
@@ -215,7 +216,8 @@ function cambiarPregunta(categoria, indice) {
 .faq h2 {
   margin: 0;
   color: var(--color-marino);
-  font-size: clamp(34px, 4vw, 48px);
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-h2);
   line-height: 1.2;
   letter-spacing: -1.5px;
 }
@@ -228,7 +230,8 @@ function cambiarPregunta(categoria, indice) {
   max-width: 430px;
   margin: 0 0 5px;
   color: var(--color-texto-secundario);
-  font-size: 15px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.9;
 }
 
@@ -281,6 +284,7 @@ function cambiarPregunta(categoria, indice) {
 
 .categoria-icono span {
   color: var(--color-tecnologico);
+  font-family: var(--fuente-texto);
   font-size: 16px;
   font-weight: 700;
 }
@@ -291,7 +295,8 @@ function cambiarPregunta(categoria, indice) {
 
 .categoria-numero {
   color: var(--color-tecnologico);
-  font-size: 9px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-etiqueta);
   font-weight: 700;
   letter-spacing: 1.5px;
 }
@@ -299,36 +304,15 @@ function cambiarPregunta(categoria, indice) {
 .categoria-titulo h3 {
   margin: 5px 0;
   color: var(--color-marino);
-  font-size: 19px;
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-h3);
 }
 
 .categoria-titulo p {
   margin: 0;
   color: var(--color-texto-secundario);
-  font-size: 12px;
-}
-
-.categoria-lineas {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  margin-left: auto;
-}
-
-.categoria-lineas span {
-  display: block;
-  height: 3px;
-  width: 16px;
-  border-radius: 5px;
-  background: var(--color-azul);
-}
-
-.categoria-lineas span:nth-child(2) {
-  opacity: 0.55;
-}
-
-.categoria-lineas span:nth-child(3) {
-  opacity: 0.25;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
 }
 
 /* PREGUNTAS */
@@ -355,13 +339,13 @@ function cambiarPregunta(categoria, indice) {
   border: none;
   background: transparent;
   color: var(--color-marino);
-  text-align: left;
   font-family: var(--fuente-texto);
+  text-align: left;
   cursor: pointer;
 }
 
 .faq-texto {
-  font-size: 14px;
+  font-size: var(--tamano-texto);
   font-weight: 600;
   line-height: 1.6;
   transition: color 0.3s ease;
@@ -392,8 +376,10 @@ function cambiarPregunta(categoria, indice) {
 .faq-respuesta p {
   margin: 0;
   color: var(--color-texto-secundario);
-  font-size: 13px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.9;
+  text-align: justify;
 }
 
 /* CIERRE */
@@ -413,13 +399,15 @@ function cambiarPregunta(categoria, indice) {
 .faq-pie p {
   margin: 0 0 5px;
   color: var(--color-marino);
-  font-size: 15px;
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-h3);
   font-weight: 700;
 }
 
 .faq-pie > div > span {
   color: var(--color-texto-secundario);
-  font-size: 13px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
 }
 
 .faq-pie a {
@@ -427,7 +415,8 @@ function cambiarPregunta(categoria, indice) {
   align-items: center;
   gap: 15px;
   color: var(--color-tecnologico);
-  font-size: 14px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-boton);
   font-weight: 600;
   text-decoration: none;
   transition: color 0.3s ease;
@@ -474,10 +463,6 @@ function cambiarPregunta(categoria, indice) {
     margin-bottom: 40px;
   }
 
-  .faq-encabezado > p {
-    font-size: 14px;
-  }
-
   .faq-categorias {
     gap: 18px;
   }
@@ -491,10 +476,6 @@ function cambiarPregunta(categoria, indice) {
     height: 45px;
   }
 
-  .categoria-titulo h3 {
-    font-size: 17px;
-  }
-
   .categoria-lineas {
     display: none;
   }
@@ -502,10 +483,6 @@ function cambiarPregunta(categoria, indice) {
   .faq-pregunta {
     gap: 12px;
     padding: 18px 2px;
-  }
-
-  .faq-texto {
-    font-size: 13px;
   }
 
   .faq-respuesta {

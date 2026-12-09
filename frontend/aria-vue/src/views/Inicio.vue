@@ -3,9 +3,8 @@
   <section id="inicio" class="inicio">
 
     <div class="inicio-contenido">
-
       <span class="etiqueta">
-        TECNOLOGÍA Y SOLUCIONES DIGITALES
+        TECNOLOGÍA Y SOLUCIONES DIGITALES - MCH ARIA
       </span>
 
       <h1>
@@ -52,13 +51,8 @@
   overflow: hidden;
 
   background-image:
-    linear-gradient(
-      90deg,
-      rgba(23, 37, 84, 0.62) 0%,
-      rgba(23, 37, 84, 0.57) 50%,
-      rgba(23, 37, 84, 0.52) 100%
-    ),
-    url('../assets/images/inicio2.png');
+    
+    url('../assets/images/inicio3.png');
 
   background-size: cover;
   background-position: center;
@@ -206,7 +200,7 @@
         rgba(23, 37, 84, 0.63) 55%,
         rgba(23, 37, 84, 0.58) 100%
       ),
-      url('../assets/images/inicio2.png');
+      url('../assets/images/inicio3.png');
 
     background-position: 65% center;
   }
@@ -245,10 +239,10 @@
         rgba(23, 37, 84, 0.72) 55%,
         rgba(23, 37, 84, 0.65) 100%
       ),
-      url('../assets/images/inicio2.png');
+      url('../assets/images/inicio3.png');
 
     background-size: cover;
-    background-position: 85% center;
+    background-position: 65% center;
     background-repeat: no-repeat;
   }
 

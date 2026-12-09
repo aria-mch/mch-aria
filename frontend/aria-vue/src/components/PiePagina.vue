@@ -128,7 +128,8 @@ import logoAria from '../assets/images/aria-pie.png'
   max-width: 300px;
   margin-top: 18px;
   color: #CBD5E1;
-  font-size: 14px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.8;
 }
 
@@ -145,13 +146,15 @@ import logoAria from '../assets/images/aria-pie.png'
 .pie-redes h3 {
   margin: 0 0 8px;
   color: white;
-  font-size: 15px;
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-h3);
   font-weight: 600;
 }
 
 .pie-enlaces a {
   color: #CBD5E1;
-  font-size: 13px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-boton);
   text-decoration: none;
   transition: color 0.3s ease;
 }
@@ -177,7 +180,8 @@ import logoAria from '../assets/images/aria-pie.png'
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 8px;
   color: #CBD5E1;
-  font-size: 13px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-boton);
   text-decoration: none;
   transition:
     color 0.3s ease,
@@ -207,7 +211,8 @@ import logoAria from '../assets/images/aria-pie.png'
   max-width: 200px;
   margin-top: 14px;
   color: #CBD5E1;
-  font-size: 12px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.7;
 }
 
@@ -225,7 +230,12 @@ import logoAria from '../assets/images/aria-pie.png'
 .pie-inferior p,
 .pie-inferior a {
   color: #CBD5E1;
-  font-size: 12px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-etiqueta);
+}
+
+.pie-inferior p {
+  margin: 0;
 }
 
 .pie-inferior a {

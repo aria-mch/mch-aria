@@ -182,7 +182,8 @@
   max-width: 520px;
   margin: 0;
   color: var(--color-texto-secundario);
-  font-size: 16px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.9;
 }
 
@@ -195,16 +196,19 @@
   display: block;
   margin-bottom: 20px;
   color: var(--color-tecnologico);
-  font-size: 12px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-etiqueta);
   font-weight: 700;
   letter-spacing: 2px;
 }
 
 .recursos h2 {
-  font-size: clamp(32px, 4vw, 48px);
+  margin: 0;
+  color: var(--color-marino);
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-h2);
   line-height: 1.2;
   letter-spacing: -1.5px;
-  margin: 0;
 }
 
 .recursos h2 span {
@@ -268,6 +272,7 @@
   top: 5px;
   left: 8px;
   color: var(--color-azul);
+  font-family: var(--fuente-texto);
   font-size: 10px;
   font-weight: 700;
 }
@@ -331,27 +336,32 @@
 
 .recurso-tipo {
   color: var(--color-tecnologico);
-  font-size: 10px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-etiqueta);
   font-weight: 700;
   letter-spacing: 1.5px;
 }
 
 .recurso h3 {
   margin: 7px 0;
-  font-size: 19px;
+  color: var(--color-marino);
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-h3);
 }
 
 .recurso-contenido p {
   max-width: 550px;
   margin: 0;
   color: var(--color-texto-secundario);
-  font-size: 14px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.7;
 }
 
 .recurso-estado {
   color: var(--color-secundario);
-  font-size: 10px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-etiqueta);
   font-weight: 700;
   letter-spacing: 1px;
   white-space: nowrap;
@@ -380,9 +390,9 @@
 
 .novedades-encabezado h3 {
   margin: 12px 0 10px;
-  color: #172554;
-  font-family: 'Inter', sans-serif;
-  font-size: 25px;
+  color: var(--color-marino);
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-h3);
   font-weight: 700;
   line-height: 1.3;
   letter-spacing: -0.6px;
@@ -391,9 +401,9 @@
 .novedades-encabezado p {
   max-width: 570px;
   margin: 0;
-  color: #64748B;
-  font-family: 'Inter', sans-serif;
-  font-size: 14px;
+  color: var(--color-texto-secundario);
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.8;
 }
 
@@ -443,7 +453,7 @@
 
 .novedades-numero {
   color: #4B83E8;
-  font-family: 'Inter', sans-serif;
+  font-family: var(--fuente-texto);
   font-size: 30px;
   font-weight: 700;
   flex-shrink: 0;
@@ -451,27 +461,28 @@
 
 .novedades-tipo {
   color: #3157A4;
-  font-family: 'Inter', sans-serif;
-  font-size: 10px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-etiqueta);
   font-weight: 700;
   letter-spacing: 1.5px;
 }
 
 .novedades-contenido h4 {
   margin: 7px 0;
-  color: #172554;
-  font-family: 'Inter', sans-serif;
-  font-size: 17px;
+  color: var(--color-marino);
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-boton);
   font-weight: 600;
   line-height: 1.4;
 }
 
 .novedades-contenido p {
   margin: 0;
-  color: #64748B;
-  font-family: 'Inter', sans-serif;
-  font-size: 13px;
+  color: var(--color-texto-secundario);
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.7;
+  text-align: justify;
 }
 
 .novedades-flecha {
@@ -507,14 +518,17 @@
 }
 
 .recursos-pie p {
+  margin: 0;
   color: var(--color-marino);
-  font-size: 15px;
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-h3);
   font-weight: 600;
 }
 
 .recursos-pie a {
   color: var(--color-tecnologico);
-  font-size: 14px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-boton);
   font-weight: 600;
   text-decoration: none;
 }
@@ -555,16 +569,10 @@
 
   .recursos-descripcion {
     grid-row: 2;
-    font-size: 14px;
-    line-height: 1.8;
   }
 
   .etiqueta {
     margin-bottom: 15px;
-  }
-
-  .recursos h2 {
-    font-size: 34px;
   }
 
   .recurso {
@@ -597,18 +605,6 @@
     padding: 28px 22px;
   }
 
-  .novedades-encabezado {
-    gap: 15px;
-  }
-
-  .novedades-encabezado h3 {
-    font-size: 22px;
-  }
-
-  .novedades-encabezado p {
-    font-size: 13px;
-  }
-
   .novedades-contenido {
     gap: 16px;
     padding: 22px 18px;
@@ -636,14 +632,6 @@
 
   .novedades-numero {
     font-size: 22px;
-  }
-
-  .novedades-contenido h4 {
-    font-size: 15px;
-  }
-
-  .novedades-contenido p {
-    font-size: 12px;
   }
 }
 

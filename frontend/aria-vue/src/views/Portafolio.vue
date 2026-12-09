@@ -111,7 +111,6 @@
               contenidos y facilitar el acceso a información
               principalmente de ámbito educativo.
             </p>
-            
           </div>
 
           <span class="proyecto-numero">02</span>
@@ -231,7 +230,6 @@
               la instalación y configuración de programas,
               considerando las necesidades de cada usuario.
             </p>
-        
           </div>
 
           <span class="proyecto-numero">04</span>
@@ -306,18 +304,24 @@
   margin-bottom: 60px;
 }
 
+/* ETIQUETAS */
+
 .etiqueta {
   display: block;
   margin-bottom: 20px;
   color: var(--color-tecnologico);
-  font-size: 12px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-etiqueta);
   font-weight: 700;
   letter-spacing: 2px;
 }
 
+/* TÍTULO PRINCIPAL */
+
 .portafolio h2 {
   max-width: 650px;
-  font-size: clamp(32px, 4vw, 48px);
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-h2);
   line-height: 1.2;
   letter-spacing: -1.5px;
 }
@@ -327,10 +331,13 @@
   color: var(--color-tecnologico);
 }
 
+/* DESCRIPCIÓN DEL ENCABEZADO */
+
 .portafolio-encabezado > p {
   max-width: 350px;
   color: var(--color-texto-secundario);
-  font-size: 15px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.8;
 }
 
@@ -383,6 +390,7 @@
   top: 20px;
   left: 20px;
   color: var(--color-secundario);
+  font-family: var(--fuente-texto);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1.5px;
@@ -927,7 +935,8 @@
   display: block;
   margin-bottom: 10px;
   color: var(--color-tecnologico);
-  font-size: 10px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-etiqueta);
   font-weight: 700;
   letter-spacing: 1.5px;
 }
@@ -936,14 +945,15 @@
   margin: 0 0 12px;
   color: var(--color-marino);
   font-family: var(--fuente-titulos);
-  font-size: 20px;
+  font-size: var(--tamano-h3);
   line-height: 1.35;
 }
 
 .proyecto-informacion p {
   margin: 0;
   color: var(--color-texto-secundario);
-  font-size: 14px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.8;
   text-align: justify;
 }
@@ -954,7 +964,8 @@
   margin: 0;
   padding-left: 18px;
   color: var(--color-texto-secundario);
-  font-size: 14px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.8;
 }
 
@@ -996,7 +1007,8 @@
   display: block;
   margin-bottom: 8px;
   color: var(--color-tecnologico);
-  font-size: 10px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-etiqueta);
   font-weight: 700;
   letter-spacing: 1.5px;
 }
@@ -1004,12 +1016,14 @@
 .publicados-encabezado h3 {
   margin: 0;
   color: var(--color-marino);
-  font-size: 21px;
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-h3);
 }
 
 .publicados-contador {
   color: var(--color-secundario);
-  font-size: 10px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-etiqueta);
   font-weight: 700;
   letter-spacing: 1px;
 }
@@ -1027,8 +1041,11 @@
   background: white;
   border: 1px solid #E2E8F0;
   border-radius: 6px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
 }
-
 
 .publicado-icono {
   width: 48px;
@@ -1052,7 +1069,8 @@
   display: block;
   margin-bottom: 6px;
   color: var(--color-secundario);
-  font-size: 9px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-etiqueta);
   font-weight: 700;
   letter-spacing: 1px;
 }
@@ -1060,13 +1078,15 @@
 .publicado-informacion h4 {
   margin: 0 0 6px;
   color: var(--color-marino);
-  font-size: 16px;
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-boton);
 }
 
 .publicado-informacion p {
   margin: 0;
   color: var(--color-texto-secundario);
-  font-size: 13px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-texto);
   line-height: 1.6;
 }
 
@@ -1076,7 +1096,8 @@
   gap: 8px;
   flex-shrink: 0;
   color: var(--color-tecnologico);
-  font-size: 13px;
+  font-family: var(--fuente-texto);
+  font-size: var(--tamano-boton);
   font-weight: 700;
   text-decoration: none;
   transition: gap 0.2s ease;
@@ -1087,13 +1108,6 @@
 }
 
 /* INTERACCIÓN - PROYECTOS PUBLICADOS */
-
-.proyecto-publicado {
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease,
-    border-color 0.3s ease;
-}
 
 @media (hover: hover) and (pointer: fine) {
   .proyecto-publicado:hover {
@@ -1106,7 +1120,6 @@
     gap: 13px;
   }
 }
-
 
 /* TABLET */
 
@@ -1163,11 +1176,6 @@
     padding: 45px 6% 60px;
   }
 
-  .portafolio h2 {
-    font-size: 32px;
-    letter-spacing: -1px;
-  }
-
   .proyecto-visual {
     min-height: 240px;
   }
@@ -1196,10 +1204,7 @@
   .proyecto-informacion {
     gap: 12px;
     padding: 20px 16px;
-  }
-
-  .proyecto h3 {
-    font-size: 19px;
+    text-align: justify;
   }
 }
 </style>
